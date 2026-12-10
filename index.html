@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Front Page — MBA Semester 2 Crammers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBF7EF; --paper-2:#F0E9DA; --card:#ffffff;
+    --ink:#1B2A3A; --ink-soft:#46586A; --grid:#E5DECF;
+    --shadow:0 1px 0 var(--grid), 0 16px 34px -24px rgba(27,42,58,.55);
+  }
+  *{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+  body{margin:0; color:var(--ink); font-family:"Inter",system-ui,sans-serif; line-height:1.55;
+    background-color:var(--paper);
+    background-image:linear-gradient(#ECE6D9 1px,transparent 1px),linear-gradient(90deg,#ECE6D9 1px,transparent 1px);
+    background-size:26px 26px;}
+  .wrap{max-width:880px; margin:0 auto; padding:30px 20px 80px}
+
+  header.mast{border-bottom:2px solid var(--ink); padding-bottom:18px; margin-bottom:6px}
+  .eyebrow{font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-soft); margin:0 0 8px}
+  h1{font-family:"Newsreader",serif; font-weight:600; font-size:clamp(34px,9vw,60px); line-height:.98; margin:0; letter-spacing:-.015em}
+  .sub{font-size:15px; color:var(--ink-soft); margin:12px 0 0; max-width:60ch}
+  .stat-line{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin:14px 0 0; display:flex; flex-wrap:wrap; gap:6px 18px}
+  .stat-line b{color:var(--ink)}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:16px; margin-top:26px}
+
+  a.card{
+    display:flex; flex-direction:column; text-decoration:none; color:inherit;
+    background:var(--card); border:1px solid var(--grid); border-left:4px solid var(--ac, var(--ink));
+    border-radius:12px; padding:18px 18px 16px; box-shadow:var(--shadow);
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  a.card:hover, a.card:focus-visible{transform:translateY(-3px); box-shadow:0 1px 0 var(--grid), 0 24px 40px -22px rgba(27,42,58,.6); outline:none}
+  a.card:focus-visible{box-shadow:0 0 0 3px var(--ac, var(--ink))}
+  .card-top{display:flex; align-items:baseline; justify-content:space-between; gap:10px}
+  .card-sub{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ac, var(--ink-soft)); font-weight:600}
+  .card-no{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-soft); border:1px solid var(--grid); border-radius:5px; padding:2px 7px; flex:none}
+  .card h2{font-family:"Newsreader",serif; font-weight:600; font-size:24px; line-height:1.05; margin:8px 0 0; letter-spacing:-.01em}
+  .card p{font-size:13.5px; color:var(--ink-soft); margin:8px 0 0}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px}
+  .tag{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.03em; color:var(--ink-soft); background:var(--paper-2); border-radius:5px; padding:3px 8px}
+  .go{margin-top:14px; font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--ac, var(--ink)); font-weight:600; display:flex; align-items:center; gap:6px}
+  .go .arrow{transition:transform .15s ease}
+  a.card:hover .go .arrow{transform:translateX(4px)}
+
+  footer{margin-top:34px; border-top:1px solid var(--grid); padding-top:16px; font-size:12.5px; color:var(--ink-soft)}
+
+  @media (prefers-reduced-motion:reduce){a.card,a.card:hover{transform:none} .go .arrow{transition:none}}
+  @media (max-width:560px){
+    .wrap{padding-left:14px; padding-right:14px}
+    .grid{grid-template-columns:1fr; gap:14px}
+    body{background-size:22px 22px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="mast">
+      <p class="eyebrow">MBA · Semester 2 · Exam Prep</p>
+      <h1>The Front Page</h1>
+      <p class="sub">Every subject's crammer in one place. Read the concepts, drill the questions, memorise the formulas — pick a subject below and close the loop before the exam does.</p>
+      <p class="stat-line"><span><b>5</b> subjects</span><span><b>2,689</b> practice questions</span><span>Every option explained</span></p>
+    </header>
+
+    <nav class="grid" aria-label="Subjects">
+      <a class="card" style="--ac:#B0802B" href="Financial_Management_Study_App.html">
+        <div class="card-top"><span class="card-sub">Financial Management</span><span class="card-no">559 Q</span></div>
+        <h2>The Hurdle Rate</h2>
+        <p>TVM, valuation, cost of capital, NPV/IRR, leverage, dividends and working capital — with every formula and worked sum from class. 72 past-exam + 266 class-quiz + 221 notes-based questions.</p>
+        <div class="tags"><span class="tag">Review</span><span class="tag">Practice</span><span class="tag">Formulas</span><span class="tag">Worked sums</span></div>
+        <span class="go">Open <span class="arrow">→</span></span>
+      </a>
+      <a class="card" style="--ac:#C2386B" href="Marketing_Management_Study_App.html">
+        <div class="card-top"><span class="card-sub">Marketing Management</span><span class="card-no">508 Q</span></div>
+        <h2>The Funnel</h2>
+        <p>Consumer and industrial buying, STP, PLC, research, metrics and digital/mobile marketing, with practice questions for all 12 weeks. 74 past-exam + 220 class-quiz + 214 notes-based questions.</p>
+        <div class="tags"><span class="tag">Review</span><span class="tag">Practice</span><span class="tag">Key facts</span></div>
+        <span class="go">Open <span class="arrow">→</span></span>
+      </a>
+      <a class="card" style="--ac:#D06B12" href="Operations_Management_Study_App.html">
+        <div class="card-top"><span class="card-sub">Operations Management</span><span class="card-no">530 Q</span></div>
+        <h2>The Shop Floor</h2>
+        <p>Forecasting, EOQ, line balancing, control charts and lean — with worked numericals and every list the quiz asks about. 75 past-exam + 220 class-quiz + 235 notes-based questions.</p>
+        <div class="tags"><span class="tag">Review</span><span class="tag">Practice</span><span class="tag">Formulas</span><span class="tag">Lists</span></div>
+        <span class="go">Open <span class="arrow">→</span></span>
+      </a>
+      <a class="card" style="--ac:#A8452E" href="HR_Management_Study_App.html">
+        <div class="card-top"><span class="card-sub">HR Management</span><span class="card-no">573 Q</span></div>
+        <h2>The People Ledger</h2>
+        <p>HRM in 12 weeks: planning, selection, training, appraisal, pay, industrial relations and the labour laws behind them. 75 past-exam + 264 class-quiz + 234 notes-based questions.</p>
+        <div class="tags"><span class="tag">Review</span><span class="tag">Practice</span><span class="tag">Key facts</span></div>
+        <span class="go">Open <span class="arrow">→</span></span>
+      </a>
+      <a class="card" style="--ac:#6D4AC8" href="Strategic_Management_Study_App.html">
+        <div class="card-top"><span class="card-sub">Strategic Management</span><span class="card-no">519 Q</span></div>
+        <h2>The Long Game</h2>
+        <p>Strategy frameworks, governance theories and Indian cases, from SWOT to blue oceans, with practice questions for every week. 75 past-exam + 220 class-quiz + 224 notes-based questions.</p>
+        <div class="tags"><span class="tag">Review</span><span class="tag">Practice</span><span class="tag">Key facts</span><span class="tag">Frameworks</span></div>
+        <span class="go">Open <span class="arrow">→</span></span>
+      </a>
+
+    </nav>
+
+    <footer>MBA Semester 2 Crammers · Tap any subject to begin. Best viewed on the device you study with.</footer>
+  </div>
+</body>
+</html>

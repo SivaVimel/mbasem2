@@ -1,0 +1,4850 @@
+Week 1
+
+Question 1
+1 / 1 pts
+Which example correctly matches the inventory policy?
+  Produce-to-order → Commodities produced on a large scale 
+Correct!
+  Produce-to-stock → OEMs producing based on anticipated demand 
+  Produce-to-order → OEMs producing variety on a large scale 
+  Produce-to-stock → Furniture customized to specifications 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following represents a productivity challenge?
+  High brand equity 
+  Product differentiation 
+  Market segmentation 
+Correct!
+  Equipment downtime 
+
+
+ 
+Question 3
+1 / 1 pts
+To achieve competitive advantage through cost leadership, operations should focus on:
+  Maximum product variety 
+  Premium pricing strategy 
+Correct!
+  Process decisions that reduce production costs 
+  Product customization 
+
+
+ 
+Question 4
+1 / 1 pts
+Which measure improves productivity through technology-enabled efficiency?
+Correct!
+  Process automation 
+  Channel expansion 
+  Brand repositioning 
+  New product pricing 
+
+
+ 
+Question 5
+1 / 1 pts
+Process and Technology Plans in operations strategy focus on:
+  Sales territories and channel partners 
+  Corporate governance and board structure 
+  Pricing and discount policies 
+Correct!
+  Production processes, facilities, and available technologies 
+
+
+ 
+Question 6
+1 / 1 pts
+In developing operations strategy, business strategy leads directly to:
+Correct!
+  Competitive priorities 
+  Regulatory compliance management 
+  Employee incentive programs 
+  Corporate mission 
+
+
+ 
+Question 7
+1 / 1 pts
+Which measure improves productivity by tracking and monitoring operational outcomes?
+Correct!
+  Performance metrics 
+  Salesforce expansion 
+  Media buying 
+  Corporate mission revision 
+
+
+ 
+Question 8
+1 / 1 pts
+“Positioning the production system” includes which components?
+  Pricing, promotion, place 
+Correct!
+  Product design, production processes, finished-goods inventory policies 
+  Debt policy, equity policy, dividend policy 
+  Segmentation, targeting, positioning 
+
+
+ 
+Question 9
+1 / 1 pts
+Custom products are characterized as:
+  Identical in material and design across customers 
+  Always produced using product-focused lines 
+Correct!
+  Unique and built-to-order 
+  Always produced in high volume for stock 
+
+
+ 
+Question 10
+1 / 1 pts
+Which of the following best describes a strategic decision in operations management?
+  Scheduling daily shifts 
+Correct!
+  Deciding on products, processes, and facilities 
+  Inspecting today’s output for defects 
+  Expediting one urgent customer order 
+
+
+ 
+Question 11
+1 / 1 pts
+Control decisions in OM are most closely associated with:
+  Entering a new international market 
+Correct!
+  Day-to-day activities like quality, production, and maintenance 
+  Choosing the corporate mission statement 
+  Long-term facility investment choices 
+
+
+ 
+Question 12
+1 / 1 pts
+Which of the following is a productivity challenge in operations management?
+  Excessive advertising spend 
+  Premium pricing strategy 
+  High market share 
+Correct!
+  Information silos 
+
+
+ 
+Question 13
+1 / 1 pts
+An operations strategy is best described as:
+  A finance plan for raising capital 
+  A marketing plan to increase brand awareness 
+Correct!
+  A long-range game plan for producing products/services to support business strategy 
+  A daily dispatching rule for jobs 
+
+
+ 
+Question 14
+1 / 1 pts
+Which measure improves productivity by enhancing workforce skills and capability?
+Correct!
+  Employee training and development 
+  Market development strategy 
+  Competitor benchmarking only 
+  Product line pruning 
+
+
+ 
+Question 15
+1 / 1 pts
+To achieve competitive advantage through differentiation, operations should focus on:
+  Fastest delivery time 
+Correct!
+  Product decisions that make offerings better than competitors 
+  Lowest cost production 
+  Highest volume production 
+
+
+ 
+Question 16
+1 / 1 pts
+Which set represents the key competitive priorities in operations management?
+  Brand, promotion, pricing, place 
+  Vision, mission, values, culture 
+Correct!
+  Cost, time, quality, flexibility 
+  Liquidity, leverage, ROI, EVA 
+
+
+ 
+Question 17
+1 / 1 pts
+Which of the following is a key component of operations strategy?
+  Public relations planning 
+Correct!
+  Positioning the production system 
+  Advertising plans 
+  Dividend policy 
+
+
+ 
+Question 18
+1 / 1 pts
+Standard products are characterized as:
+  Always unique and built-to-order 
+  Only services, never physical goods 
+Correct!
+  Having the same quality and material 
+  Products that require no process design 
+
+
+ 
+Question 19
+1 / 1 pts
+Facility plans in operations strategy encompass:
+  Recruitment, selection, appraisal 
+  Branding, promotion, pricing 
+  Segmentation, targeting, positioning 
+Correct!
+  Capacity, location, and layout 
+
+
+ 
+Question 20
+1 / 1 pts
+Strategic Allocation of Resources includes:
+  Only advertising budgets 
+  Only raw material purchasing contracts 
+Correct!
+  Cash, capital funds, capacity, workers, research labs, engineers, and machines 
+  Only weekly production schedules 
+
+
+Question 1
+1 / 1 pts
+Which of the following represents a productivity challenge?
+Correct!
+  Equipment downtime 
+  High brand equity 
+  Product differentiation 
+  Market segmentation 
+
+
+ 
+Question 2
+1 / 1 pts
+Process and Technology Plans in operations strategy focus on:
+  Pricing and discount policies 
+Correct!
+  Production processes, facilities, and available technologies 
+  Sales territories and channel partners 
+  Corporate governance and board structure 
+
+
+ 
+Question 3
+1 / 1 pts
+In developing operations strategy, business strategy leads directly to:
+Correct!
+  Competitive priorities 
+  Regulatory compliance management 
+  Corporate mission 
+  Employee incentive programs 
+
+
+ 
+Question 4
+1 / 1 pts
+Custom products are characterized as:
+  Always produced using product-focused lines 
+  Always produced in high volume for stock 
+  Identical in material and design across customers 
+Correct!
+  Unique and built-to-order 
+
+
+ 
+Question 5
+1 / 1 pts
+To achieve competitive advantage through differentiation, operations should focus on:
+Correct!
+  Product decisions that make offerings better than competitors 
+  Fastest delivery time 
+  Lowest cost production 
+  Highest volume production 
+
+
+ 
+Question 6
+1 / 1 pts
+To achieve competitive advantage through cost leadership, operations should focus on:
+  Premium pricing strategy 
+  Maximum product variety 
+Correct!
+  Process decisions that reduce production costs 
+  Product customization 
+
+
+ 
+Question 7
+1 / 1 pts
+An operations strategy is best described as:
+Correct!
+  A long-range game plan for producing products/services to support business strategy 
+  A finance plan for raising capital 
+  A marketing plan to increase brand awareness 
+  A daily dispatching rule for jobs 
+
+
+ 
+Question 8
+1 / 1 pts
+Which of the following is a productivity challenge in operations management?
+Correct!
+  Information silos 
+  Premium pricing strategy 
+  Excessive advertising spend 
+  High market share 
+
+
+ 
+Question 9
+1 / 1 pts
+Which measure improves productivity by tracking and monitoring operational outcomes?
+  Salesforce expansion 
+  Corporate mission revision 
+Correct!
+  Performance metrics 
+  Media buying 
+
+
+ 
+Question 10
+1 / 1 pts
+Control decisions in OM are most closely associated with:
+  Choosing the corporate mission statement 
+  Entering a new international market 
+  Long-term facility investment choices 
+Correct!
+  Day-to-day activities like quality, production, and maintenance 
+
+
+ 
+Question 11
+1 / 1 pts
+Which measure improves productivity by enhancing workforce skills and capability?
+Correct!
+  Employee training and development 
+  Market development strategy 
+  Competitor benchmarking only 
+  Product line pruning 
+
+
+ 
+Question 12
+1 / 1 pts
+Which measure improves productivity through technology-enabled efficiency?
+Correct!
+  Process automation 
+  Brand repositioning 
+  Channel expansion 
+  New product pricing 
+
+
+ 
+Question 13
+1 / 1 pts
+Which set represents the key competitive priorities in operations management?
+  Brand, promotion, pricing, place 
+  Vision, mission, values, culture 
+  Liquidity, leverage, ROI, EVA 
+Correct!
+  Cost, time, quality, flexibility 
+
+
+ 
+Question 14
+1 / 1 pts
+Which of the following is a key component of operations strategy?
+Correct!
+  Positioning the production system 
+  Dividend policy 
+  Advertising plans 
+  Public relations planning 
+
+
+ 
+Question 15
+1 / 1 pts
+Which example correctly matches the inventory policy?
+Correct!
+  Produce-to-stock → OEMs producing based on anticipated demand 
+  Produce-to-stock → Furniture customized to specifications 
+  Produce-to-order → OEMs producing variety on a large scale 
+  Produce-to-order → Commodities produced on a large scale 
+
+
+ 
+Question 16
+1 / 1 pts
+“Positioning the production system” includes which components?
+  Debt policy, equity policy, dividend policy 
+Correct!
+  Product design, production processes, finished-goods inventory policies 
+  Pricing, promotion, place 
+  Segmentation, targeting, positioning 
+
+
+ 
+Question 17
+1 / 1 pts
+Standard products are characterized as:
+  Only services, never physical goods 
+Correct!
+  Having the same quality and material 
+  Always unique and built-to-order 
+  Products that require no process design 
+
+
+ 
+Question 18
+1 / 1 pts
+Facility plans in operations strategy encompass:
+  Segmentation, targeting, positioning 
+  Recruitment, selection, appraisal 
+  Branding, promotion, pricing 
+Correct!
+  Capacity, location, and layout 
+
+
+ 
+Question 19
+1 / 1 pts
+Which of the following best describes a strategic decision in operations management?
+  Scheduling daily shifts 
+  Inspecting today’s output for defects 
+  Expediting one urgent customer order 
+Correct!
+  Deciding on products, processes, and facilities 
+
+
+ 
+Question 20
+1 / 1 pts
+Strategic Allocation of Resources includes:
+  Only weekly production schedules 
+  Only raw material purchasing contracts 
+Correct!
+  Cash, capital funds, capacity, workers, research labs, engineers, and machines 
+  Only advertising budgets 
+
+
+Week 2
+
+Question 1
+1 / 1 pts
+Which of the following is explicitly listed as a “measure forecast error” method?
+  Judgement method 
+  Technology forecast 
+Correct!
+  Mean absolute percentage error 
+  Weighted moving average 
+
+
+ 
+Question 2
+1 / 1 pts
+“Risk mitigation for seasonal demand” is best associated with managing:
+  Office electricity consumption only 
+  Employee absenteeism 
+Correct!
+  Seasonal fluctuations in demand 
+  Currency exchange rates only 
+
+
+ 
+Question 3
+1 / 1 pts
+Which of the following is not listed as a “type of forecast”?
+  Demand forecast 
+  Economic forecast 
+Correct!
+  Motivation forecast 
+  Technology forecast 
+
+
+ 
+Question 4
+0 / 1 pts
+Using a weighted moving average for June with weights 0.6 (May), 0.3 (Apr), 0.1 (Mar), and sales May=39, Apr=38, Mar=37, the forecast is:
+You Answered
+  38.1 
+  38.8 
+  39.0 
+Correct Answer
+  38.5 
+
+
+ 
+Question 5
+1 / 1 pts
+Which demand pattern is listed among common demand patterns?
+  Branding 
+  Delegation 
+Correct!
+  Seasonality 
+  Profitability 
+
+
+ 
+Question 6
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+Correct!
+  Strategic planning 
+  Event photography planning 
+  Campus cultural planning 
+  Interior design planning 
+
+
+ 
+Question 7
+1 / 1 pts
+Which set contains only items listed under forecast error measures?
+  MA, WMA, Naive 
+  Economic, Technology, Demand 
+  Horizontal, Trends, Cycles 
+Correct!
+  MAD, MSE, MAPE 
+
+
+ 
+Question 8
+1 / 1 pts
+A demand pattern that is neither systematic trend nor seasonality and appears unpredictable is listed as:
+  Technology forecast 
+  Trend projection 
+  Strategic planning 
+Correct!
+  Random variations 
+
+
+ 
+Question 9
+1 / 1 pts
+Which method listed explicitly indicates assigning different weights to past observations?
+  Trend projection using regression 
+  Moving average 
+Correct!
+  Weighted moving average 
+  Naive approach 
+
+
+ 
+Question 10
+1 / 1 pts
+Which set contains only demand patterns listed in the topic?
+  Segmentation, targeting, positioning 
+  Pricing, promotion, place 
+Correct!
+  Horizontal, trends, seasonality 
+  Hiring, training, appraisal 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+Correct!
+  Risk management 
+  Brand logo redesign 
+  Office seating allocation 
+  Employee recreation 
+
+
+ 
+Question 12
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+Correct!
+  Supply chain management 
+  Sports scheduling 
+  Talent show planning 
+  Festival event management 
+
+
+ 
+Question 13
+1 / 1 pts
+If the moving-average window (number of periods) is increased, the forecast generally becomes:
+  Always exactly equal to last month’s demand 
+  More random (less stable) 
+Correct!
+  More smoothed (less responsive) 
+  Independent of historical data 
+
+
+ 
+Question 14
+1 / 1 pts
+Given actual sales: Jan=30, Feb=35, Mar=37, Apr=38, May=39, the 3-month moving average forecast for June is:
+Correct!
+  38.0 
+  38.5 
+  39.0 
+  37.0 
+
+
+ 
+Question 15
+1 / 1 pts
+Which need focuses on aligning forecasting with stages like introduction, growth, maturity, and decline?
+  Risk management 
+  Customer service optimization 
+  Resource allocation 
+Correct!
+  Product life cycle management 
+
+
+ 
+Question 16
+1 / 1 pts
+In a weighted moving average, the weights are typically chosen so that they:
+  Must all be equal 
+  Sum to 0 
+Correct!
+  Sum to 1 
+  Must all be negative 
+
+
+ 
+Question 17
+1 / 1 pts
+Which of the following is not listed as a demand pattern?
+  Random variations 
+Correct!
+  Shareholder value 
+  Cycles 
+  Trends 
+
+
+ 
+Question 18
+1 / 1 pts
+Which demand pattern is listed that typically represents longer up-and-down movements?
+  Market research 
+  Financial planning 
+  Capacity 
+Correct!
+  Cycles 
+
+
+ 
+Question 19
+1 / 1 pts
+Demand forecasting supports decision-making for:
+Correct!
+  All of the above 
+  Resource allocation 
+  Financial planning 
+  Marketing strategies 
+
+
+ 
+Question 20
+1 / 1 pts
+Which of the following belongs to the set of time-series demand forecasting techniques listed?
+  Naive approach 
+  Weighted moving average 
+Correct!
+  All of the above 
+  Moving average 
+
+
+Question 1
+1 / 1 pts
+Which demand pattern is listed that typically represents longer up-and-down movements?
+  Market research 
+Correct!
+  Cycles 
+  Financial planning 
+  Capacity 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+  Sports scheduling 
+Correct!
+  Supply chain management 
+  Festival event management 
+  Talent show planning 
+
+
+ 
+Question 3
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+Correct!
+  Strategic planning 
+  Campus cultural planning 
+  Interior design planning 
+  Event photography planning 
+
+
+ 
+Question 4
+1 / 1 pts
+Which demand pattern is listed among common demand patterns?
+  Branding 
+  Delegation 
+  Profitability 
+Correct!
+  Seasonality 
+
+
+ 
+Question 5
+1 / 1 pts
+Given actual sales: Jan=30, Feb=35, Mar=37, Apr=38, May=39, the 3-month moving average forecast for June is:
+Correct!
+  38.0 
+  37.0 
+  38.5 
+  39.0 
+
+
+ 
+Question 6
+1 / 1 pts
+“Risk mitigation for seasonal demand” is best associated with managing:
+Correct!
+  Seasonal fluctuations in demand 
+  Employee absenteeism 
+  Office electricity consumption only 
+  Currency exchange rates only 
+
+
+ 
+Question 7
+1 / 1 pts
+Which need focuses on aligning forecasting with stages like introduction, growth, maturity, and decline?
+Correct!
+  Product life cycle management 
+  Customer service optimization 
+  Resource allocation 
+  Risk management 
+
+
+ 
+Question 8
+1 / 1 pts
+A demand pattern that is neither systematic trend nor seasonality and appears unpredictable is listed as:
+Correct!
+  Random variations 
+  Trend projection 
+  Strategic planning 
+  Technology forecast 
+
+
+ 
+Question 9
+1 / 1 pts
+Demand forecasting supports decision-making for:
+  Resource allocation 
+  Marketing strategies 
+Correct!
+  All of the above 
+  Financial planning 
+
+
+ 
+Question 10
+1 / 1 pts
+Which of the following is not listed as a demand pattern?
+  Trends 
+  Cycles 
+  Random variations 
+Correct!
+  Shareholder value 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is listed as a key need for demand forecasting?
+  Brand logo redesign 
+  Office seating allocation 
+  Employee recreation 
+Correct!
+  Risk management 
+
+
+ 
+Question 12
+1 / 1 pts
+Which set contains only demand patterns listed in the topic?
+  Hiring, training, appraisal 
+  Segmentation, targeting, positioning 
+  Pricing, promotion, place 
+Correct!
+  Horizontal, trends, seasonality 
+
+
+ 
+Question 13
+1 / 1 pts
+Which of the following belongs to the set of time-series demand forecasting techniques listed?
+  Moving average 
+  Weighted moving average 
+  Naive approach 
+Correct!
+  All of the above 
+
+
+ 
+Question 14
+1 / 1 pts
+Which method listed explicitly indicates assigning different weights to past observations?
+  Naive approach 
+  Trend projection using regression 
+  Moving average 
+Correct!
+  Weighted moving average 
+
+
+ 
+Question 15
+1 / 1 pts
+If the moving-average window (number of periods) is increased, the forecast generally becomes:
+  Independent of historical data 
+  More random (less stable) 
+  Always exactly equal to last month’s demand 
+Correct!
+  More smoothed (less responsive) 
+
+
+ 
+Question 16
+1 / 1 pts
+Which of the following is not listed as a “type of forecast”?
+  Technology forecast 
+  Economic forecast 
+Correct!
+  Motivation forecast 
+  Demand forecast 
+
+
+ 
+Question 17
+1 / 1 pts
+Which of the following is explicitly listed as a “measure forecast error” method?
+Correct!
+  Mean absolute percentage error 
+  Technology forecast 
+  Weighted moving average 
+  Judgement method 
+
+
+ 
+Question 18
+1 / 1 pts
+In a weighted moving average, the weights are typically chosen so that they:
+  Must all be equal 
+Correct!
+  Sum to 1 
+  Sum to 0 
+  Must all be negative 
+
+
+ 
+Question 19
+1 / 1 pts
+Using a weighted moving average for June with weights 0.6 (May), 0.3 (Apr), 0.1 (Mar), and sales May=39, Apr=38, Mar=37, the forecast is:
+  39.0 
+  38.8 
+Correct!
+  38.5 
+  38.1 
+
+
+ 
+Question 20
+1 / 1 pts
+Which set contains only items listed under forecast error measures?
+  Economic, Technology, Demand 
+  MA, WMA, Naive 
+Correct!
+  MAD, MSE, MAPE 
+  Horizontal, Trends, Cycles 
+
+
+Week 3
+
+Question 1
+1 / 1 pts
+Which is an example of batch production mentioned in the teaching content?
+  Demand seasonality analysis 
+Correct!
+  Batches of bread, cakes, and pastries 
+  Economic forecasting 
+  Facility location planning 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is listed as a QFD-related activity?
+  Foreign exchange hedging 
+  Dividend payout planning 
+Correct!
+  Market Research 
+  Sales commission design 
+
+
+ 
+Question 3
+1 / 1 pts
+Which of the following is an example commonly associated with mass production?
+  One-off interior decor project 
+  Handcrafted unique sculpture 
+Correct!
+  Household appliances 
+  Customized prototype for a single customer 
+
+
+ 
+Question 4
+1 / 1 pts
+The effectiveness of the production process significantly affects an organization’s ability to:
+  Avoid all competition permanently 
+Correct!
+  Meet demand and control costs 
+  Operate without any resources 
+  Eliminate the need for strategy 
+
+
+ 
+Question 5
+1 / 1 pts
+Which of the following is listed as a QFD-related activity?
+Correct!
+  Prototype Testing 
+  Moving average computation 
+  Plant location selection 
+  Time-series forecasting 
+
+
+ 
+Question 6
+1 / 1 pts
+Which stage focuses on filtering out weak ideas before major resources are committed?
+  Post Launch Evaluation 
+  Final Product/Service Testing 
+Correct!
+  Idea Screening 
+  Market Testing 
+
+
+ 
+Question 7
+1 / 1 pts
+The primary objective of mass production is to produce:
+  Only prototypes for market testing 
+  Only intangible outputs 
+Correct!
+  High volume of identical items efficiently 
+  Low volume of highly customized items 
+
+
+ 
+Question 8
+1 / 1 pts
+Which factor considers external competitive/supplier/customer conditions that may shift over time?
+  Cycle time only 
+Correct!
+  Market dynamics 
+  Flow balancing 
+  Process mapping 
+
+
+ 
+Question 9
+1 / 1 pts
+“Customer-as-Product” emphasizes treating customers as:
+Correct!
+  Valuable assets integral to the value proposition 
+  Only cost drivers to be minimized 
+  Only users of after-sales service 
+  Unpredictable noise in the system 
+
+
+ 
+Question 10
+1 / 1 pts
+Which factor in make-or-buy decisions deals most with supplier/market uncertainty and exposure?
+  Prototype testing 
+  Market testing 
+  Concept design 
+Correct!
+  Risk management 
+
+
+ 
+Question 11
+1 / 1 pts
+Which factor influences a make-or-buy decision by emphasizing keeping attention on core activities?
+  Horizontal demand 
+  Random variation 
+  Seasonality 
+Correct!
+  Strategic focus 
+
+
+ 
+Question 12
+1 / 1 pts
+Which factor is most directly related to ensuring standards are met and oversight is maintained?
+Correct!
+  Quality and control 
+  Technology forecast 
+  Economic forecast 
+  Trend projection 
+
+
+ 
+Question 13
+1 / 1 pts
+Which stage focuses on building a preliminary working version of the product for validation?
+  Concept Design 
+Correct!
+  Prototype Development 
+  Idea Screening 
+  Commercialization 
+
+
+ 
+Question 14
+1 / 1 pts
+Batch production involves:
+  Producing only services with customer participation 
+Correct!
+  Producing a limited quantity before moving to the next set 
+  Continuous nonstop production with minimal variation 
+  Producing a single unit at a time only 
+
+
+ 
+Question 15
+1 / 1 pts
+Which activity explicitly connects QFD thinking to support after the sale?
+  Process flowcharting 
+  Weighted moving average 
+  Correlation analysis 
+Correct!
+  After Sales Service and troubleshooting 
+
+
+ 
+Question 16
+1 / 1 pts
+Which stage is most associated with broad market push activities after the product is ready to go to market?
+Correct!
+  Launch and Promotion 
+  Basic Research 
+  Process-focused Production 
+  Idea Generation 
+
+
+ 
+Question 17
+1 / 1 pts
+Which stage comes after Idea Screening in the product development process?
+  Launch and Promotion 
+  Process Analysis 
+Correct!
+  Concept Development and Testing 
+  After Sales Service 
+
+
+ 
+Question 18
+1 / 1 pts
+Which is a correct sequence of steps in business process analysis?
+Correct!
+  Define → Collect Data → Map → Analyze → Improve 
+  Collect Data → Improve → Define → Map → Analyze 
+  Analyze → Improve → Map → Collect Data → Define 
+  Improve → Map → Define → Analyze → Collect Data 
+
+
+ 
+Question 19
+1 / 1 pts
+In service process design, “quasi-manufacturing” typically implies:
+  Only customized services with extreme variety 
+  Purely manual operations with no automation 
+Correct!
+  High capital investment and relatively low customer contact 
+  Low capital investment and high customer contact 
+
+
+ 
+Question 20
+1 / 1 pts
+Which example best fits “Customer-as-Participant”?
+  A firm forecasts demand using moving averages 
+Correct!
+  Customers submit and influence service ideas via a feedback/suggestion platform 
+  A firm runs continuous 24/7 production 
+  A firm performs correlation analysis 
+
+
+Question 1
+1 / 1 pts
+Batch production involves:
+  Producing a single unit at a time only 
+  Continuous nonstop production with minimal variation 
+  Producing only services with customer participation 
+Correct!
+  Producing a limited quantity before moving to the next set 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is listed as a QFD-related activity?
+  Foreign exchange hedging 
+Correct!
+  Market Research 
+  Sales commission design 
+  Dividend payout planning 
+
+
+ 
+Question 3
+1 / 1 pts
+Which factor in make-or-buy decisions deals most with supplier/market uncertainty and exposure?
+  Market testing 
+  Concept design 
+  Prototype testing 
+Correct!
+  Risk management 
+
+
+ 
+Question 4
+1 / 1 pts
+Which stage comes after Idea Screening in the product development process?
+Correct!
+  Concept Development and Testing 
+  After Sales Service 
+  Launch and Promotion 
+  Process Analysis 
+
+
+ 
+Question 5
+1 / 1 pts
+Which factor is most directly related to ensuring standards are met and oversight is maintained?
+Correct!
+  Quality and control 
+  Technology forecast 
+  Trend projection 
+  Economic forecast 
+
+
+ 
+Question 6
+1 / 1 pts
+In service process design, “quasi-manufacturing” typically implies:
+  Low capital investment and high customer contact 
+  Only customized services with extreme variety 
+Correct!
+  High capital investment and relatively low customer contact 
+  Purely manual operations with no automation 
+
+
+ 
+Question 7
+1 / 1 pts
+Which of the following is an example commonly associated with mass production?
+  Handcrafted unique sculpture 
+  Customized prototype for a single customer 
+Correct!
+  Household appliances 
+  One-off interior decor project 
+
+
+ 
+Question 8
+1 / 1 pts
+Which of the following is listed as a QFD-related activity?
+  Time-series forecasting 
+  Plant location selection 
+Correct!
+  Prototype Testing 
+  Moving average computation 
+
+
+ 
+Question 9
+1 / 1 pts
+Which factor influences a make-or-buy decision by emphasizing keeping attention on core activities?
+  Horizontal demand 
+Correct!
+  Strategic focus 
+  Seasonality 
+  Random variation 
+
+
+ 
+Question 10
+1 / 1 pts
+Which stage is most associated with broad market push activities after the product is ready to go to market?
+Correct!
+  Launch and Promotion 
+  Idea Generation 
+  Process-focused Production 
+  Basic Research 
+
+
+ 
+Question 11
+1 / 1 pts
+Which stage focuses on filtering out weak ideas before major resources are committed?
+Correct!
+  Idea Screening 
+  Final Product/Service Testing 
+  Post Launch Evaluation 
+  Market Testing 
+
+
+ 
+Question 12
+1 / 1 pts
+The effectiveness of the production process significantly affects an organization’s ability to:
+  Eliminate the need for strategy 
+Correct!
+  Meet demand and control costs 
+  Avoid all competition permanently 
+  Operate without any resources 
+
+
+ 
+Question 13
+1 / 1 pts
+The primary objective of mass production is to produce:
+  Low volume of highly customized items 
+  Only intangible outputs 
+Correct!
+  High volume of identical items efficiently 
+  Only prototypes for market testing 
+
+
+ 
+Question 14
+1 / 1 pts
+Which is a correct sequence of steps in business process analysis?
+  Improve → Map → Define → Analyze → Collect Data 
+Correct!
+  Define → Collect Data → Map → Analyze → Improve 
+  Analyze → Improve → Map → Collect Data → Define 
+  Collect Data → Improve → Define → Map → Analyze 
+
+
+ 
+Question 15
+1 / 1 pts
+“Customer-as-Product” emphasizes treating customers as:
+  Only users of after-sales service 
+Correct!
+  Valuable assets integral to the value proposition 
+  Unpredictable noise in the system 
+  Only cost drivers to be minimized 
+
+
+ 
+Question 16
+1 / 1 pts
+Which activity explicitly connects QFD thinking to support after the sale?
+  Weighted moving average 
+  Process flowcharting 
+Correct!
+  After Sales Service and troubleshooting 
+  Correlation analysis 
+
+
+ 
+Question 17
+1 / 1 pts
+Which factor considers external competitive/supplier/customer conditions that may shift over time?
+  Process mapping 
+Correct!
+  Market dynamics 
+  Cycle time only 
+  Flow balancing 
+
+
+ 
+Question 18
+1 / 1 pts
+Which example best fits “Customer-as-Participant”?
+  A firm forecasts demand using moving averages 
+Correct!
+  Customers submit and influence service ideas via a feedback/suggestion platform 
+  A firm runs continuous 24/7 production 
+  A firm performs correlation analysis 
+
+
+ 
+Question 19
+1 / 1 pts
+Which stage focuses on building a preliminary working version of the product for validation?
+  Concept Design 
+Correct!
+  Prototype Development 
+  Commercialization 
+  Idea Screening 
+
+
+ 
+Question 20
+1 / 1 pts
+Which is an example of batch production mentioned in the teaching content?
+Correct!
+  Batches of bread, cakes, and pastries 
+  Demand seasonality analysis 
+  Economic forecasting 
+  Facility location planning 
+
+
+Week 4
+
+Question 1
+1 / 1 pts
+In the work study structure, “work measurement” is linked with:
+  House of Quality 
+  Idea screening 
+Correct!
+  Time study 
+  Motion study 
+
+
+ 
+Question 2
+1 / 1 pts
+In the method study procedure, the first step is:
+Correct!
+  Select 
+  Develop 
+  Install 
+  Maintain 
+
+
+ 
+Question 3
+1 / 1 pts
+Time study includes challenges such as:
+  Guaranteed accuracy in all environments 
+Correct!
+  Subjectivity and bias 
+  Zero worker concerns by default 
+  No resource requirements 
+
+
+ 
+Question 4
+1 / 1 pts
+Which is listed as a benefit of method study?
+  Increased demand uncertainty 
+  Higher inventory waste 
+  Lower collaboration 
+Correct!
+  Reduced costs 
+
+
+ 
+Question 5
+1 / 1 pts
+Which is listed as an application of motion study?
+  Brand positioning 
+  Dividend policy setting 
+Correct!
+  Tool and equipment placement 
+  Sales territory planning 
+
+
+ 
+Question 6
+1 / 1 pts
+Which is listed as a benefit of method study?
+  Reduced forecasting accuracy 
+Correct!
+  Enhanced safety and ergonomics 
+  More random variations in output 
+  Lower decision-making quality 
+
+
+ 
+Question 7
+1 / 1 pts
+Work study typically involves two main techniques:
+  Regression analysis and correlation analysis 
+Correct!
+  Time study and motion study 
+  Trend projection and moving average 
+  Product design and process analysis 
+
+
+ 
+Question 8
+1 / 1 pts
+Which is listed as a challenge associated with time studies?
+Correct!
+  Resistance from workers 
+  Perfect representativeness with tiny samples 
+  Unlimited budgets 
+  No ethical concerns ever 
+
+
+ 
+Question 9
+1 / 1 pts
+Which option correctly matches the pairings in work study?
+  Method study → Time study; Work measurement → Motion study 
+  Method study → Regression; Work measurement → Correlation 
+  Method study → Forecasting; Work measurement → Inventory control 
+Correct!
+  Method study → Motion study; Work measurement → Time study 
+
+
+ 
+Question 10
+1 / 1 pts
+Which is listed as an application of motion study?
+  Product life cycle management 
+  Financial statement auditing 
+  Price skimming 
+Correct!
+  Workflow optimization 
+
+
+ 
+Question 11
+1 / 1 pts
+In the method study procedure, which step focuses on putting the new method into operation?
+Correct!
+  Install 
+  Examine 
+  Maintain 
+  Develop 
+
+
+ 
+Question 12
+1 / 1 pts
+In motion study, which step comes after observing motions?
+Correct!
+  Classifying motions 
+  Selecting the job 
+  Improving layout and design 
+  Implementing changes 
+
+
+ 
+Question 13
+1 / 1 pts
+Which is listed as an application of motion study?
+  Market testing 
+  Demand forecasting 
+Correct!
+  Workstation design 
+  Technology forecasting 
+
+
+ 
+Question 14
+1 / 1 pts
+Effective job design can lead to:
+  More resistance to change 
+  Higher inventory holding costs 
+  Reduced quality control 
+Correct!
+  Lower turnover and absenteeism rates 
+
+
+ 
+Question 15
+1 / 1 pts
+In the method study procedure, which step comes immediately after “Record”?
+  Maintain 
+  Select 
+  Install 
+Correct!
+  Examine 
+
+
+ 
+Question 16
+1 / 1 pts
+Which is one of the key steps of motion study?
+  Draft the corporate mission 
+  Compute exponential smoothing 
+Correct!
+  Observing motions 
+  Run correlation analysis 
+
+
+ 
+Question 17
+1 / 1 pts
+In the method study procedure, which step focuses on creating the improved method/solution?
+  Maintain 
+  Record 
+Correct!
+  Develop 
+  Select 
+
+
+ 
+Question 18
+1 / 1 pts
+Motion study is stated to contribute to initiatives such as:
+Correct!
+  Lean Manufacturing and Six Sigma 
+  Only advertising optimization 
+  Only credit risk scoring 
+  Only economic policy design 
+
+
+ 
+Question 19
+1 / 1 pts
+Which is listed as an outcome of effective job design?
+  Higher employee fatigue as a standard 
+Correct!
+  Improved safety and quality control 
+  Reduced need for any training 
+  Increased production delays by design 
+
+
+ 
+Question 20
+1 / 1 pts
+A key aim of motion study is to:
+  Replace quality control with speed 
+  Increase customer contact intentionally 
+Correct!
+  Reduce worker fatigue by improving ergonomic conditions 
+  Eliminate all automation 
+
+
+Question 1
+1 / 1 pts
+Which is listed as an application of motion study?
+Correct!
+  Workstation design 
+  Market testing 
+  Demand forecasting 
+  Technology forecasting 
+
+
+ 
+Question 2
+1 / 1 pts
+A key aim of motion study is to:
+  Increase customer contact intentionally 
+Correct!
+  Reduce worker fatigue by improving ergonomic conditions 
+  Replace quality control with speed 
+  Eliminate all automation 
+
+
+ 
+Question 3
+1 / 1 pts
+Work study typically involves two main techniques:
+  Trend projection and moving average 
+  Product design and process analysis 
+Correct!
+  Time study and motion study 
+  Regression analysis and correlation analysis 
+
+
+ 
+Question 4
+1 / 1 pts
+Time study includes challenges such as:
+  Guaranteed accuracy in all environments 
+  Zero worker concerns by default 
+  No resource requirements 
+Correct!
+  Subjectivity and bias 
+
+
+ 
+Question 5
+1 / 1 pts
+Which is listed as an application of motion study?
+Correct!
+  Tool and equipment placement 
+  Sales territory planning 
+  Dividend policy setting 
+  Brand positioning 
+
+
+ 
+Question 6
+1 / 1 pts
+Which is listed as an outcome of effective job design?
+Correct!
+  Improved safety and quality control 
+  Increased production delays by design 
+  Reduced need for any training 
+  Higher employee fatigue as a standard 
+
+
+ 
+Question 7
+1 / 1 pts
+In the method study procedure, the first step is:
+  Develop 
+Correct!
+  Select 
+  Maintain 
+  Install 
+
+
+ 
+Question 8
+1 / 1 pts
+Which is listed as an application of motion study?
+  Product life cycle management 
+  Financial statement auditing 
+Correct!
+  Workflow optimization 
+  Price skimming 
+
+
+ 
+Question 9
+1 / 1 pts
+Motion study is stated to contribute to initiatives such as:
+  Only credit risk scoring 
+Correct!
+  Lean Manufacturing and Six Sigma 
+  Only economic policy design 
+  Only advertising optimization 
+
+
+ 
+Question 10
+1 / 1 pts
+In motion study, which step comes after observing motions?
+Correct!
+  Classifying motions 
+  Implementing changes 
+  Improving layout and design 
+  Selecting the job 
+
+
+ 
+Question 11
+1 / 1 pts
+Which is listed as a challenge associated with time studies?
+  Perfect representativeness with tiny samples 
+  Unlimited budgets 
+  No ethical concerns ever 
+Correct!
+  Resistance from workers 
+
+
+ 
+Question 12
+1 / 1 pts
+In the method study procedure, which step focuses on putting the new method into operation?
+  Maintain 
+  Develop 
+  Examine 
+Correct!
+  Install 
+
+
+ 
+Question 13
+1 / 1 pts
+Which is listed as a benefit of method study?
+Correct!
+  Reduced costs 
+  Increased demand uncertainty 
+  Higher inventory waste 
+  Lower collaboration 
+
+
+ 
+Question 14
+1 / 1 pts
+Effective job design can lead to:
+Correct!
+  Lower turnover and absenteeism rates 
+  More resistance to change 
+  Reduced quality control 
+  Higher inventory holding costs 
+
+
+ 
+Question 15
+1 / 1 pts
+In the work study structure, “work measurement” is linked with:
+  Motion study 
+Correct!
+  Time study 
+  House of Quality 
+  Idea screening 
+
+
+ 
+Question 16
+1 / 1 pts
+In the method study procedure, which step focuses on creating the improved method/solution?
+  Select 
+  Maintain 
+  Record 
+Correct!
+  Develop 
+
+
+ 
+Question 17
+1 / 1 pts
+Which is listed as a benefit of method study?
+Correct!
+  Enhanced safety and ergonomics 
+  Lower decision-making quality 
+  Reduced forecasting accuracy 
+  More random variations in output 
+
+
+ 
+Question 18
+1 / 1 pts
+Which is one of the key steps of motion study?
+Correct!
+  Observing motions 
+  Compute exponential smoothing 
+  Run correlation analysis 
+  Draft the corporate mission 
+
+
+ 
+Question 19
+1 / 1 pts
+Which option correctly matches the pairings in work study?
+  Method study → Forecasting; Work measurement → Inventory control 
+Correct!
+  Method study → Motion study; Work measurement → Time study 
+  Method study → Regression; Work measurement → Correlation 
+  Method study → Time study; Work measurement → Motion study 
+
+
+ 
+Question 20
+1 / 1 pts
+In the method study procedure, which step comes immediately after “Record”?
+  Maintain 
+Correct!
+  Examine 
+  Select 
+  Install 
+
+
+Week 5
+
+Question 1
+1 / 1 pts
+A key objective of retail layout is:
+  Eliminating precedence constraints 
+Correct!
+  Maximum customer exposure to as many products as possible 
+  Minimizing theoretical minimum stations 
+  Maximizing warehouse inward flow only 
+
+
+ 
+Question 2
+1 / 1 pts
+Which statement about fixed-position layout is correct?
+Correct!
+  It has the poorest space utilization and is difficult to make efficient 
+  It is the standard approach for job shops 
+  It provides the best space utilization of all layouts 
+  It is used primarily for retail display planning 
+
+
+ 
+Question 3
+1 / 1 pts
+A process layout is associated with:
+Correct!
+  A job shop with flexible flow and varied process requirements 
+  High-volume assembly lines with identical routing 
+  Strictly office cubicles only 
+  A product that remains stationary 
+
+
+ 
+Question 4
+1 / 1 pts
+Office layout design procedures often try to maximize:
+Correct!
+  Proximity of workers whose jobs require frequent interaction 
+  The number of private offices regardless of need 
+  The distance between interacting workers 
+  The number of warehouses per building 
+
+
+ 
+Question 5
+1 / 1 pts
+Facility planning is based on:
+  Social media sentiment and promotions 
+  The short-run dispatching rules only 
+Correct!
+  The long-range strategic plan 
+  Employee satisfaction surveys only 
+
+
+ 
+Question 6
+1 / 1 pts
+In line balancing, a typical assumption stated is:
+Correct!
+  One worker is assigned to one workstation 
+  One worker performs all tasks in the entire line 
+  One station is shared by multiple lines without constraints 
+  One workstation is assigned to multiple products simultaneously 
+
+
+ 
+Question 7
+1 / 1 pts
+“Office landscaping” commonly refers to:
+  Warehouse cross-docking 
+Correct!
+  Cubicles partitions 
+  Factory fixed-position stations 
+  Job-shop departments 
+
+
+ 
+Question 8
+1 / 1 pts
+Which is a manufacturing facility layout type listed in the session content?
+  Advertising layout 
+  Incentive layout 
+  Forecasting layout 
+Correct!
+  Cellular layout 
+
+
+ 
+Question 9
+1 / 1 pts
+Which is a way of expanding capacity?
+  Reducing inventories only 
+  Phasing out products without replacement 
+  Selling existing facilities 
+Correct!
+  Subcontracting 
+
+
+ 
+Question 10
+1 / 1 pts
+A primary objective of retail layout is to:
+  Maximizing warehouse inward flow only 
+  Minimizing theoretical minimum stations 
+  Eliminating precedence constraints 
+Correct!
+  Maximize net profit per square foot of display space 
+
+
+ 
+Question 11
+1 / 1 pts
+In an Activity-on-Node (AON) network:
+  Arcs represent activities and nodes represent precedence 
+  Nodes represent warehouses and arcs represent trucks 
+  Nodes represent costs and arcs represent revenues 
+Correct!
+  Nodes represent activities and arcs represent precedence relationships 
+
+
+ 
+Question 12
+1 / 1 pts
+The load-distance method is primarily used to:
+  Decide office privacy rules 
+Correct!
+  Evaluate location alternatives using loads and distances 
+  Determine product life cycle stage 
+  Balance an assembly line 
+
+
+ 
+Question 13
+1 / 1 pts
+If a line must produce 2,400 units per week and operates 60 hours per week, the desired output rate is:
+  60 units per hour 
+  2,400 units per hour 
+  24 units per hour 
+Correct!
+  40 units per hour 
+
+
+ 
+Question 14
+1 / 1 pts
+Technological precedence requirements mean:
+  All tasks must take exactly the same time 
+Correct!
+  Certain tasks must be completed before others can begin 
+  Tasks can be done in any order without restrictions 
+  Tasks are determined only by marketing priorities 
+
+
+ 
+Question 15
+1 / 1 pts
+A key factor in office design, besides interaction needs, is:
+  Product-focused flow 
+Correct!
+  Privacy 
+  Load distance 
+  Seasonality 
+
+
+ 
+Question 16
+1 / 1 pts
+The weighted factor rating (weighted score) method is best described as:
+  Forecasting demand using exponential smoothing 
+Correct!
+  Assigning weights and scores to location factors to compare alternatives 
+  Picking the site with the lowest land cost only 
+  Choosing a location randomly to avoid bias 
+
+
+ 
+Question 17
+1 / 1 pts
+Traditional office layouts are characterized by:
+  Workers constantly moving among activity zones 
+Correct!
+  Private offices 
+  Workstations arranged only as an assembly line 
+  Storage racks optimized for forklifts 
+
+
+ 
+Question 18
+1 / 1 pts
+A product layout is also known as a:
+Correct!
+  Line-flow layout 
+  Fixed-position layout 
+  Flexible-flow layout 
+  Activity-settings layout 
+
+
+ 
+Question 19
+1 / 1 pts
+Facility layout planning includes planning for:
+  Only salary structures for workers 
+  Only the external branding of the plant 
+  Only customer segmentation strategy 
+Correct!
+  Flow patterns of materials and people around, into, and within buildings 
+
+
+ 
+Question 20
+1 / 1 pts
+Which is a way of reducing capacity?
+  Expanding and updating facilities 
+  Developing sites and buying equipment 
+  Reactivating facilities 
+Correct!
+  Selling existing facilities 
+
+
+Question 1
+1 / 1 pts
+“Office landscaping” commonly refers to:
+  Job-shop departments 
+  Warehouse cross-docking 
+Correct!
+  Cubicles partitions 
+  Factory fixed-position stations 
+
+
+ 
+Question 2
+1 / 1 pts
+In line balancing, a typical assumption stated is:
+  One worker performs all tasks in the entire line 
+  One workstation is assigned to multiple products simultaneously 
+  One station is shared by multiple lines without constraints 
+Correct!
+  One worker is assigned to one workstation 
+
+
+ 
+Question 3
+1 / 1 pts
+The weighted factor rating (weighted score) method is best described as:
+  Forecasting demand using exponential smoothing 
+Correct!
+  Assigning weights and scores to location factors to compare alternatives 
+  Choosing a location randomly to avoid bias 
+  Picking the site with the lowest land cost only 
+
+
+ 
+Question 4
+1 / 1 pts
+Facility layout planning includes planning for:
+  Only customer segmentation strategy 
+Correct!
+  Flow patterns of materials and people around, into, and within buildings 
+  Only the external branding of the plant 
+  Only salary structures for workers 
+
+
+ 
+Question 5
+1 / 1 pts
+In an Activity-on-Node (AON) network:
+Correct!
+  Nodes represent activities and arcs represent precedence relationships 
+  Nodes represent costs and arcs represent revenues 
+  Nodes represent warehouses and arcs represent trucks 
+  Arcs represent activities and nodes represent precedence 
+
+
+ 
+Question 6
+1 / 1 pts
+A key factor in office design, besides interaction needs, is:
+  Load distance 
+Correct!
+  Privacy 
+  Seasonality 
+  Product-focused flow 
+
+
+ 
+Question 7
+1 / 1 pts
+Facility planning is based on:
+  The short-run dispatching rules only 
+  Employee satisfaction surveys only 
+Correct!
+  The long-range strategic plan 
+  Social media sentiment and promotions 
+
+
+ 
+Question 8
+1 / 1 pts
+Technological precedence requirements mean:
+  Tasks can be done in any order without restrictions 
+  All tasks must take exactly the same time 
+Correct!
+  Certain tasks must be completed before others can begin 
+  Tasks are determined only by marketing priorities 
+
+
+ 
+Question 9
+1 / 1 pts
+A key objective of retail layout is:
+  Minimizing theoretical minimum stations 
+Correct!
+  Maximum customer exposure to as many products as possible 
+  Eliminating precedence constraints 
+  Maximizing warehouse inward flow only 
+
+
+ 
+Question 10
+1 / 1 pts
+Which is a way of reducing capacity?
+  Developing sites and buying equipment 
+  Expanding and updating facilities 
+Correct!
+  Selling existing facilities 
+  Reactivating facilities 
+
+
+ 
+Question 11
+1 / 1 pts
+Which statement about fixed-position layout is correct?
+Correct!
+  It has the poorest space utilization and is difficult to make efficient 
+  It is used primarily for retail display planning 
+  It provides the best space utilization of all layouts 
+  It is the standard approach for job shops 
+
+
+ 
+Question 12
+1 / 1 pts
+Which is a manufacturing facility layout type listed in the session content?
+Correct!
+  Cellular layout 
+  Advertising layout 
+  Forecasting layout 
+  Incentive layout 
+
+
+ 
+Question 13
+1 / 1 pts
+A product layout is also known as a:
+Correct!
+  Line-flow layout 
+  Fixed-position layout 
+  Activity-settings layout 
+  Flexible-flow layout 
+
+
+ 
+Question 14
+1 / 1 pts
+If a line must produce 2,400 units per week and operates 60 hours per week, the desired output rate is:
+  2,400 units per hour 
+  24 units per hour 
+  60 units per hour 
+Correct!
+  40 units per hour 
+
+
+ 
+Question 15
+1 / 1 pts
+Office layout design procedures often try to maximize:
+  The distance between interacting workers 
+  The number of private offices regardless of need 
+Correct!
+  Proximity of workers whose jobs require frequent interaction 
+  The number of warehouses per building 
+
+
+ 
+Question 16
+1 / 1 pts
+A primary objective of retail layout is to:
+  Eliminating precedence constraints 
+  Maximizing warehouse inward flow only 
+  Minimizing theoretical minimum stations 
+Correct!
+  Maximize net profit per square foot of display space 
+
+
+ 
+Question 17
+1 / 1 pts
+Traditional office layouts are characterized by:
+  Workers constantly moving among activity zones 
+  Storage racks optimized for forklifts 
+Correct!
+  Private offices 
+  Workstations arranged only as an assembly line 
+
+
+ 
+Question 18
+1 / 1 pts
+Which is a way of expanding capacity?
+Correct!
+  Subcontracting 
+  Selling existing facilities 
+  Reducing inventories only 
+  Phasing out products without replacement 
+
+
+ 
+Question 19
+1 / 1 pts
+A process layout is associated with:
+Correct!
+  A job shop with flexible flow and varied process requirements 
+  Strictly office cubicles only 
+  A product that remains stationary 
+  High-volume assembly lines with identical routing 
+
+
+ 
+Question 20
+1 / 1 pts
+The load-distance method is primarily used to:
+  Balance an assembly line 
+Correct!
+  Evaluate location alternatives using loads and distances 
+  Decide office privacy rules 
+  Determine product life cycle stage 
+
+
+Week 6
+
+Question 1
+1 / 1 pts
+Capacity management is described as an iterative process that involves continuous:
+  Expanding capacity every quarter 
+  Ignoring performance feedback 
+Correct!
+  Monitoring, analysis, and adaptation 
+  Hiring freezes and salary cuts only 
+
+
+ 
+Question 2
+1 / 1 pts
+The goal of capacity management includes ensuring the right resources while maintaining:
+  High lead times for stability 
+Correct!
+  Cost-effectiveness and flexibility 
+  Minimum customer responsiveness 
+  Maximum inventory at all times 
+
+
+ 
+Question 3
+1 / 1 pts
+A strategy to address bottlenecks is:
+  Increasing random variation 
+  Eliminating quality checks 
+Correct!
+  Upgrading technology 
+  Reducing maintenance permanently 
+
+
+ 
+Question 4
+1 / 1 pts
+Which is listed as a risk that may affect demand?
+  Perfectly stable regulations always 
+  Zero competition in all markets 
+  Fixed-position layout 
+Correct!
+  Changes in market conditions 
+
+
+ 
+Question 5
+1 / 1 pts
+Which formula represents effective capacity (as given in the session)?
+  Effective capacity = Fixed costs + Variable costs 
+Correct!
+  Effective capacity = Design capacity × Efficiency 
+  Effective capacity = Total revenue − Total costs 
+  Effective capacity = Design capacity ÷ Efficiency 
+
+
+ 
+Question 6
+1 / 1 pts
+Which is listed as a risk that may affect demand?
+Correct!
+  Regulatory changes 
+  Regression always being linear 
+  Batch size optimization only 
+  Product-focused layout 
+
+
+ 
+Question 7
+1 / 1 pts
+In the Theory of Constraints (TOC), a constraint is:
+  Only a financial metric 
+  Only a marketing limitation 
+Correct!
+  Any factor that limits system performance and restricts output 
+  Only an HR policy 
+
+
+ 
+Question 8
+1 / 1 pts
+Why is design capacity often higher than effective capacity?
+  Effective capacity ignores real-world constraints 
+Correct!
+  Effective capacity reflects what can realistically be achieved 
+  They are always equal in practice 
+  Design capacity assumes normal operating conditions only 
+
+
+ 
+Question 9
+1 / 1 pts
+The basic principles of TOC include: Identification of constraint, exploitation, subordination of other processes, elevation of the constraint, and:
+  Market testing of new ideas 
+  Eliminating all variation in demand 
+Correct!
+  Repetition of the process 
+  Replacing forecasting with intuition 
+
+
+ 
+Question 10
+1 / 1 pts
+Demand management starts with analysing historical data to identify:
+  Patents, trademarks, and licensing terms 
+  Employee performance ratings only 
+Correct!
+  Patterns, trends, and seasonality in customer demand 
+  Dividend payouts and capital structure 
+
+
+ 
+Question 11
+1 / 1 pts
+After bottlenecks are identified, strategies to address them may include:
+  Reducing all capacities uniformly 
+  Ignoring the constraint to improve non-bottlenecks first 
+  Eliminating forecasting activities 
+Correct!
+  Reallocating resources 
+
+
+ 
+Question 12
+1 / 1 pts
+Demand management is best described as the systematic process of forecasting, understanding, and:
+  Replacing capacity planning entirely 
+Correct!
+  Influencing customer demand for a product or service 
+  Eliminating customer demand variability 
+  Removing customer feedback from planning 
+
+
+ 
+Question 13
+1 / 1 pts
+The ratio of effective capacity to design capacity is known as the:
+  Utilization index 
+  Break-even ratio 
+  Contribution margin ratio 
+Correct!
+  Efficiency ratio 
+
+
+ 
+Question 14
+1 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+  QFD 
+  Process layout 
+  Weighted moving average 
+Correct!
+  Scalability 
+
+
+ 
+Question 15
+1 / 1 pts
+Which formula represents design capacity?
+  Design capacity = Design capacity × Efficiency 
+  Design capacity = Fixed costs ÷ Contribution margin 
+  Design capacity = Effective capacity ÷ Utilization 
+Correct!
+  Design capacity = Number of units × Time period 
+
+
+ 
+Question 16
+0 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+  Break-even point 
+Correct Answer
+  Buffer management 
+  Job rotation 
+You Answered
+  Trend projection 
+
+
+ 
+Question 17
+1 / 1 pts
+Demand planning involves collaboration with stakeholders such as:
+  Only customers 
+Correct!
+  Sales, marketing, production, and supply chain teams 
+  Only external auditors 
+  Only the legal department 
+
+
+ 
+Question 18
+1 / 1 pts
+Which is a common sign of bottlenecks?
+  Zero variation in demand 
+  No work-in-process inventory 
+Correct!
+  Queues and excessive wait times 
+  Perfectly balanced workloads everywhere 
+
+
+ 
+Question 19
+0 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+Correct Answer
+  Lead time management 
+  House of Quality 
+You Answered
+  Delphi method 
+  Office landscaping 
+
+
+ 
+Question 20
+1 / 1 pts
+A bottleneck is best described as:
+  Any step with the highest number of employees 
+Correct!
+  A constraint limiting the overall throughput or capacity of a system 
+  A process with the highest automation 
+  Any step with the lowest fixed cost 
+
+
+Question 1
+1 / 1 pts
+A bottleneck is best described as:
+  Any step with the lowest fixed cost 
+Correct!
+  A constraint limiting the overall throughput or capacity of a system 
+  A process with the highest automation 
+  Any step with the highest number of employees 
+
+
+ 
+Question 2
+1 / 1 pts
+Which formula represents effective capacity (as given in the session)?
+  Effective capacity = Design capacity ÷ Efficiency 
+  Effective capacity = Fixed costs + Variable costs 
+  Effective capacity = Total revenue − Total costs 
+Correct!
+  Effective capacity = Design capacity × Efficiency 
+
+
+ 
+Question 3
+1 / 1 pts
+Which is a common sign of bottlenecks?
+  Zero variation in demand 
+  Perfectly balanced workloads everywhere 
+  No work-in-process inventory 
+Correct!
+  Queues and excessive wait times 
+
+
+ 
+Question 4
+1 / 1 pts
+A strategy to address bottlenecks is:
+Correct!
+  Upgrading technology 
+  Eliminating quality checks 
+  Reducing maintenance permanently 
+  Increasing random variation 
+
+
+ 
+Question 5
+1 / 1 pts
+Demand management is best described as the systematic process of forecasting, understanding, and:
+Correct!
+  Influencing customer demand for a product or service 
+  Replacing capacity planning entirely 
+  Eliminating customer demand variability 
+  Removing customer feedback from planning 
+
+
+ 
+Question 6
+1 / 1 pts
+Demand planning involves collaboration with stakeholders such as:
+  Only external auditors 
+  Only the legal department 
+Correct!
+  Sales, marketing, production, and supply chain teams 
+  Only customers 
+
+
+ 
+Question 7
+1 / 1 pts
+Why is design capacity often higher than effective capacity?
+  Effective capacity ignores real-world constraints 
+  They are always equal in practice 
+  Design capacity assumes normal operating conditions only 
+Correct!
+  Effective capacity reflects what can realistically be achieved 
+
+
+ 
+Question 8
+1 / 1 pts
+The basic principles of TOC include: Identification of constraint, exploitation, subordination of other processes, elevation of the constraint, and:
+  Market testing of new ideas 
+  Replacing forecasting with intuition 
+  Eliminating all variation in demand 
+Correct!
+  Repetition of the process 
+
+
+ 
+Question 9
+1 / 1 pts
+Capacity management is described as an iterative process that involves continuous:
+  Expanding capacity every quarter 
+Correct!
+  Monitoring, analysis, and adaptation 
+  Ignoring performance feedback 
+  Hiring freezes and salary cuts only 
+
+
+ 
+Question 10
+1 / 1 pts
+After bottlenecks are identified, strategies to address them may include:
+Correct!
+  Reallocating resources 
+  Eliminating forecasting activities 
+  Reducing all capacities uniformly 
+  Ignoring the constraint to improve non-bottlenecks first 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+Correct!
+  Scalability 
+  Process layout 
+  Weighted moving average 
+  QFD 
+
+
+ 
+Question 12
+1 / 1 pts
+The goal of capacity management includes ensuring the right resources while maintaining:
+  Minimum customer responsiveness 
+Correct!
+  Cost-effectiveness and flexibility 
+  Maximum inventory at all times 
+  High lead times for stability 
+
+
+ 
+Question 13
+0 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+You Answered
+  Trend projection 
+  Job rotation 
+  Break-even point 
+Correct Answer
+  Buffer management 
+
+
+ 
+Question 14
+1 / 1 pts
+In the Theory of Constraints (TOC), a constraint is:
+  Only a financial metric 
+  Only a marketing limitation 
+  Only an HR policy 
+Correct!
+  Any factor that limits system performance and restricts output 
+
+
+ 
+Question 15
+1 / 1 pts
+Which is listed as a risk that may affect demand?
+  Batch size optimization only 
+  Regression always being linear 
+Correct!
+  Regulatory changes 
+  Product-focused layout 
+
+
+ 
+Question 16
+1 / 1 pts
+Demand management starts with analysing historical data to identify:
+  Dividend payouts and capital structure 
+  Patents, trademarks, and licensing terms 
+  Employee performance ratings only 
+Correct!
+  Patterns, trends, and seasonality in customer demand 
+
+
+ 
+Question 17
+1 / 1 pts
+The ratio of effective capacity to design capacity is known as the:
+  Utilization index 
+  Break-even ratio 
+Correct!
+  Efficiency ratio 
+  Contribution margin ratio 
+
+
+ 
+Question 18
+1 / 1 pts
+Which is listed as a risk that may affect demand?
+  Perfectly stable regulations always 
+Correct!
+  Changes in market conditions 
+  Zero competition in all markets 
+  Fixed-position layout 
+
+
+ 
+Question 19
+0 / 1 pts
+Which of the following is listed as a capacity planning strategy?
+  House of Quality 
+  Office landscaping 
+You Answered
+  Delphi method 
+Correct Answer
+  Lead time management 
+
+
+ 
+Question 20
+1 / 1 pts
+Which formula represents design capacity?
+  Design capacity = Effective capacity ÷ Utilization 
+  Design capacity = Fixed costs ÷ Contribution margin 
+Correct!
+  Design capacity = Number of units × Time period 
+  Design capacity = Design capacity × Efficiency 
+
+
+Week 7
+
+Question 1
+1 / 1 pts
+Sales and Operations Planning (S&OP) is best described as:
+Correct!
+  An integrated planning process that synchronizes financial, supply, and demand planning 
+  A method for scheduling machine maintenance 
+  A warehouse layout technique for minimizing handling cost 
+  A quality control tool for defect reduction 
+
+
+ 
+Question 2
+1 / 1 pts
+Lead time demand in the ROP formula means:
+  Total annual demand 
+  Demand during a production shutdown 
+Correct!
+  Average demand during the lead time 
+  Maximum demand in a year 
+
+
+ 
+Question 3
+1 / 1 pts
+In ABC analysis, Class A items typically represent about:
+  50 percent of SKUs and 5 percent of dollar usage 
+Correct!
+  20 percent of SKUs and 80 percent of dollar usage 
+  30 percent of SKUs and 15 percent of dollar usage 
+  80 percent of SKUs and 20 percent of dollar usage 
+
+
+ 
+Question 4
+1 / 1 pts
+In S&OP, demand planning mainly uses:
+  Only production schedules 
+Correct!
+  Past performance, marketing strategies, and industry trends 
+  Only warehouse stock records 
+  Only supplier contracts 
+
+
+ 
+Question 5
+1 / 1 pts
+Which of the following is the first step in S&OP?
+  Implementation 
+  Production and supply planning 
+  Executive Sales & Operations meeting
+Correct!
+  Gather and manage data 
+
+
+ 
+Question 6
+1 / 1 pts
+Which of the following is an EOQ assumption?
+  Replenishment is delayed intentionally 
+  Multiple products are optimized together 
+Correct!
+  The model is calculated for only one product 
+  Purchase price changes with every order 
+
+
+ 
+Question 7
+1 / 1 pts
+Which of the following is listed as a benefit of ROP?
+  Eliminates demand uncertainty 
+Correct!
+  Prevents stockouts 
+  Reduces product quality 
+  Increases setup costs 
+
+
+ 
+Question 8
+1 / 1 pts
+Lot size refers to:
+  The physical size of a warehouse 
+Correct!
+  The amount of a product ordered at one time 
+  The number of machines in a production line 
+  The distance between two replenishment orders 
+
+
+ 
+Question 9
+1 / 1 pts
+Partially completed goods are called:
+Correct!
+  Work in progress 
+  Replacement stock 
+  Finished goods 
+  Pipeline inventory 
+
+
+ 
+Question 10
+1 / 1 pts
+A company has an annual demand of 7,200 units, ordering cost of Rs. 50 per order, and holding cost of Rs. 8 per unit per year. What is the EOQ?
+Correct!
+  300 units 
+  250 units 
+  400 units 
+  360 units 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is classified as a type of inventory?
+  Market segmentation data 
+  Customer complaints 
+Correct!
+  Replacement parts, tools, and supplies 
+  Sales commissions 
+
+
+ 
+Question 12
+1 / 1 pts
+Which of the following is a need for inventory management?
+Correct!
+  Saves money 
+  Eliminates forecasting error 
+  Increases setup time 
+  Reduces product design complexity 
+
+
+ 
+Question 13
+1 / 1 pts
+One assumption of the EOQ model is that:
+  Lead time fluctuates frequently 
+Correct!
+  The cost of ordering remains constant 
+  Demand is always seasonal 
+  Quantity discounts are always available 
+
+
+ 
+Question 14
+1 / 1 pts
+If the annual demand for an item is 7,200 units and the EOQ is 400 units, how many orders will be placed per year?
+  30 
+  20 
+Correct!
+  18 
+  24 
+
+
+ 
+Question 15
+1 / 1 pts
+A company has annual demand of 10,000 units, ordering cost of Rs. 40 per order; and holding cost of Rs. 10 per unit per year. What is the approximate EOQ?
+Correct!
+  283 units 
+  400 units 
+  316 units 
+  200 units 
+
+
+ 
+Question 16
+1 / 1 pts
+Which step comes immediately after demand planning in the S&OP process?
+Correct!
+  Production and supply planning 
+  Executive Sales & Operations meeting
+  Implementation 
+  Gather and manage data 
+
+
+ 
+Question 17
+1 / 1 pts
+A company places 24 orders in a year of 288 working days. What is the average duration between orders?
+  10 days 
+  16 days 
+  14 days 
+Correct!
+  12 days 
+
+
+ 
+Question 18
+1 / 1 pts
+A product has an average daily demand of 40 units, lead time of 5 days, and safety stock of 30 units. What is the reorder point (ROP)?
+Correct!
+  230 units 
+  200 units 
+  180 units 
+  250 units 
+
+
+ 
+Question 19
+1 / 1 pts
+The reorder point (ROP) formula is:
+  ROP = Ordering Cost + Holding Cost 
+Correct!
+  ROP = Lead Time Demand + Safety Stock 
+  ROP = EOQ + Carrying Cost 
+  ROP = Annual Demand / Number of Orders 
+
+
+ 
+Question 20
+1 / 1 pts
+Which of the following is a need for inventory management?
+  Increases order frequency 
+  Raises storage costs 
+  Reduces customer contact 
+Correct!
+  Prevents stockouts 
+
+
+Question 1
+1 / 1 pts
+If the annual demand for an item is 7,200 units and the EOQ is 400 units, how many orders will be placed per year?
+  30 
+  20 
+  24 
+Correct!
+  18 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is the first step in S&OP?
+Correct!
+  Gather and manage data 
+  Implementation 
+  Production and supply planning 
+  Executive Sales & Operations meeting
+
+
+ 
+Question 3
+1 / 1 pts
+Lead time demand in the ROP formula means:
+Correct!
+  Average demand during the lead time 
+  Maximum demand in a year 
+  Demand during a production shutdown 
+  Total annual demand 
+
+
+ 
+Question 4
+1 / 1 pts
+Sales and Operations Planning (S&OP) is best described as:
+  A quality control tool for defect reduction 
+Correct!
+  An integrated planning process that synchronizes financial, supply, and demand planning 
+  A method for scheduling machine maintenance 
+  A warehouse layout technique for minimizing handling cost 
+
+
+ 
+Question 5
+1 / 1 pts
+Lot size refers to:
+Correct!
+  The amount of a product ordered at one time 
+  The physical size of a warehouse 
+  The distance between two replenishment orders 
+  The number of machines in a production line 
+
+
+ 
+Question 6
+1 / 1 pts
+Which of the following is a need for inventory management?
+  Raises storage costs 
+  Reduces customer contact 
+  Increases order frequency 
+Correct!
+  Prevents stockouts 
+
+
+ 
+Question 7
+1 / 1 pts
+Which of the following is an EOQ assumption?
+  Purchase price changes with every order 
+Correct!
+  The model is calculated for only one product 
+  Multiple products are optimized together 
+  Replenishment is delayed intentionally 
+
+
+ 
+Question 8
+1 / 1 pts
+One assumption of the EOQ model is that:
+Correct!
+  The cost of ordering remains constant 
+  Quantity discounts are always available 
+  Lead time fluctuates frequently 
+  Demand is always seasonal 
+
+
+ 
+Question 9
+1 / 1 pts
+Which of the following is listed as a benefit of ROP?
+Correct!
+  Prevents stockouts 
+  Eliminates demand uncertainty 
+  Reduces product quality 
+  Increases setup costs 
+
+
+ 
+Question 10
+1 / 1 pts
+A company has annual demand of 10,000 units, ordering cost of Rs. 40 per order; and holding cost of Rs. 10 per unit per year. What is the approximate EOQ?
+  316 units 
+  400 units 
+Correct!
+  283 units 
+  200 units 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is a need for inventory management?
+  Eliminates forecasting error 
+  Reduces product design complexity 
+  Increases setup time 
+Correct!
+  Saves money 
+
+
+ 
+Question 12
+1 / 1 pts
+Which of the following is classified as a type of inventory?
+  Customer complaints 
+  Sales commissions 
+Correct!
+  Replacement parts, tools, and supplies 
+  Market segmentation data 
+
+
+ 
+Question 13
+1 / 1 pts
+In ABC analysis, Class A items typically represent about:
+  30 percent of SKUs and 15 percent of dollar usage 
+Correct!
+  20 percent of SKUs and 80 percent of dollar usage 
+  50 percent of SKUs and 5 percent of dollar usage 
+  80 percent of SKUs and 20 percent of dollar usage 
+
+
+ 
+Question 14
+1 / 1 pts
+Which step comes immediately after demand planning in the S&OP process?
+  Executive Sales & Operations meeting
+  Gather and manage data 
+  Implementation 
+Correct!
+  Production and supply planning 
+
+
+ 
+Question 15
+1 / 1 pts
+The reorder point (ROP) formula is:
+Correct!
+  ROP = Lead Time Demand + Safety Stock 
+  ROP = Ordering Cost + Holding Cost 
+  ROP = EOQ + Carrying Cost 
+  ROP = Annual Demand / Number of Orders 
+
+
+ 
+Question 16
+1 / 1 pts
+A company has an annual demand of 7,200 units, ordering cost of Rs. 50 per order, and holding cost of Rs. 8 per unit per year. What is the EOQ?
+  400 units 
+  250 units 
+  360 units 
+Correct!
+  300 units 
+
+
+ 
+Question 17
+1 / 1 pts
+In S&OP, demand planning mainly uses:
+  Only supplier contracts 
+  Only production schedules 
+  Only warehouse stock records 
+Correct!
+  Past performance, marketing strategies, and industry trends 
+
+
+ 
+Question 18
+1 / 1 pts
+A product has an average daily demand of 40 units, lead time of 5 days, and safety stock of 30 units. What is the reorder point (ROP)?
+  180 units 
+Correct!
+  230 units 
+  250 units 
+  200 units 
+
+
+ 
+Question 19
+1 / 1 pts
+A company places 24 orders in a year of 288 working days. What is the average duration between orders?
+  16 days 
+  10 days 
+Correct!
+  12 days 
+  14 days 
+
+
+ 
+Question 20
+1 / 1 pts
+Partially completed goods are called:
+  Finished goods 
+  Pipeline inventory 
+  Replacement stock 
+Correct!
+  Work in progress 
+
+
+Week 8
+
+Question 1
+1 / 1 pts
+Compared with MRP I, MRP II includes:
+  lower flexibility 
+Correct!
+  capacity planning 
+  only stock counting 
+  less integration 
+
+
+ 
+Question 2
+1 / 1 pts
+Material Requirements Planning (MRP I) is best described as:
+  a quality audit method 
+Correct!
+  a supply planning system 
+  a pricing control tool 
+  a customer service module 
+
+
+ 
+Question 3
+1 / 1 pts
+Which of the following is an output of the master production scheduling process?
+  customer survey 
+Correct!
+  master schedule 
+  labor roster 
+  supplier list 
+
+
+ 
+Question 4
+0 / 1 pts
+MRP II expands MRP I by incorporating additional resources such as:
+  discounts and rebates 
+  branding and media 
+You Answered
+  labels and packaging 
+Correct Answer
+  labor and finance 
+
+
+ 
+Question 5
+1 / 1 pts
+Which of the following is listed as an input to the master production scheduling process?
+  material plan 
+  shop control 
+Correct!
+  demand forecast 
+  work orders 
+
+
+ 
+Question 6
+1 / 1 pts
+Which of the following is an objective of MPS?
+  product branding 
+  employee rotation 
+  market segmentation 
+Correct!
+  inventory control 
+
+
+ 
+Question 7
+1 / 1 pts
+The ERP approach where the firm switches all at once is called:
+  pilot model 
+  phased rollout 
+  hybrid method 
+Correct!
+  big bang 
+
+
+ 
+Question 8
+1 / 1 pts
+After assessing customer demand, the next step is to:
+  redesign the product 
+Correct!
+  align resources and output 
+  prepare customer invoices 
+  launch the ERP system 
+
+
+ 
+Question 9
+1 / 1 pts
+Which ERP approach runs old and new systems together for a period?
+  process transit 
+  pilot use 
+Correct!
+  parallel adoption 
+  hybrid rollout 
+
+
+ 
+Question 10
+1 / 1 pts
+ERP software supports automation in areas such as finance, HR, manufacturing, and:
+  lot sizing 
+  line balancing 
+  product decline 
+Correct!
+  procurement 
+
+
+ 
+Question 11
+1 / 1 pts
+The main aim of master production scheduling is to:
+  increase buffer stock 
+  reduce machine speed 
+Correct!
+  improve delivery performance 
+  avoid all forecasting 
+
+
+ 
+Question 12
+1 / 1 pts
+MRP I is used mainly by:
+  service-only firms 
+  legal offices 
+  retail banks 
+Correct!
+  product manufacturers 
+
+
+ 
+Question 13
+1 / 1 pts
+Which of the following is listed as a benefit of MRP II?
+  cut all inventory 
+  remove capacity limits 
+  replace suppliers fully 
+Correct!
+  optimize machinery use 
+
+
+ 
+Question 14
+1 / 1 pts
+In ERP implementation stages, the phase where workflows are analyzed and migration is planned is:
+  rollout 
+  testing 
+Correct!
+  design 
+  support 
+
+
+ 
+Question 15
+1 / 1 pts
+Which of the following is listed as an input to the master production scheduling process?
+Correct!
+  on-hand inventory 
+  work orders 
+  cost reports 
+  purchase plans 
+
+
+ 
+Question 16
+1 / 1 pts
+In the master production scheduling process, ATP stands for:
+Correct!
+  available to promise 
+  annual task plan 
+  adjusted total production 
+  approved time process 
+
+
+ 
+Question 17
+1 / 1 pts
+Which of the following is an input of MRP I?
+  profit margin 
+  customer loyalty 
+Correct!
+  scheduled receipts 
+  market share 
+
+
+ 
+Question 18
+1 / 1 pts
+Which of the following is an objective of MPS?
+  quality circles 
+  media planning 
+Correct!
+  delivery time 
+  pricing strategy 
+
+
+ 
+Question 19
+1 / 1 pts
+Which of the following is an input of MRP I?
+Correct!
+  BOM 
+  store layout 
+  ad budget 
+  brand equity 
+
+
+ 
+Question 20
+1 / 1 pts
+Which of the following is an output of MRP-I?
+  facility layout 
+  demand pattern 
+Correct!
+  purchase orders 
+  workforce plan 
+
+
+Question 1
+1 / 1 pts
+The main aim of master production scheduling is to:
+  reduce machine speed 
+  increase buffer stock 
+Correct!
+  improve delivery performance 
+  avoid all forecasting 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is an output of MRP-I?
+  facility layout 
+  demand pattern 
+  workforce plan 
+Correct!
+  purchase orders 
+
+
+ 
+Question 3
+1 / 1 pts
+Which of the following is an objective of MPS?
+  product branding 
+Correct!
+  inventory control 
+  employee rotation 
+  market segmentation 
+
+
+ 
+Question 4
+1 / 1 pts
+Which of the following is an objective of MPS?
+  quality circles 
+Correct!
+  delivery time 
+  media planning 
+  pricing strategy 
+
+
+ 
+Question 5
+1 / 1 pts
+ERP software supports automation in areas such as finance, HR, manufacturing, and:
+  product decline 
+  lot sizing 
+Correct!
+  procurement 
+  line balancing 
+
+
+ 
+Question 6
+1 / 1 pts
+In the master production scheduling process, ATP stands for:
+  adjusted total production 
+  approved time process 
+Correct!
+  available to promise 
+  annual task plan 
+
+
+ 
+Question 7
+1 / 1 pts
+MRP I is used mainly by:
+Correct!
+  product manufacturers 
+  service-only firms 
+  retail banks 
+  legal offices 
+
+
+ 
+Question 8
+1 / 1 pts
+The ERP approach where the firm switches all at once is called:
+  phased rollout 
+Correct!
+  big bang 
+  pilot model 
+  hybrid method 
+
+
+ 
+Question 9
+1 / 1 pts
+Which of the following is listed as an input to the master production scheduling process?
+  work orders 
+Correct!
+  on-hand inventory 
+  cost reports 
+  purchase plans 
+
+
+ 
+Question 10
+1 / 1 pts
+In ERP implementation stages, the phase where workflows are analyzed and migration is planned is:
+Correct!
+  design 
+  rollout 
+  testing 
+  support 
+
+
+ 
+Question 11
+1 / 1 pts
+Which ERP approach runs old and new systems together for a period?
+  hybrid rollout 
+  pilot use 
+  process transit 
+Correct!
+  parallel adoption 
+
+
+ 
+Question 12
+1 / 1 pts
+Which of the following is an input of MRP I?
+Correct!
+  scheduled receipts 
+  profit margin 
+  market share 
+  customer loyalty 
+
+
+ 
+Question 13
+1 / 1 pts
+Which of the following is listed as a benefit of MRP II?
+Correct!
+  optimize machinery use 
+  replace suppliers fully 
+  remove capacity limits 
+  cut all inventory 
+
+
+ 
+Question 14
+1 / 1 pts
+Material Requirements Planning (MRP I) is best described as:
+Correct!
+  a supply planning system 
+  a pricing control tool 
+  a quality audit method 
+  a customer service module 
+
+
+ 
+Question 15
+1 / 1 pts
+Compared with MRP I, MRP II includes:
+  only stock counting 
+  lower flexibility 
+  less integration 
+Correct!
+  capacity planning 
+
+
+ 
+Question 16
+1 / 1 pts
+Which of the following is an input of MRP I?
+  brand equity 
+  store layout 
+  ad budget 
+Correct!
+  BOM 
+
+
+ 
+Question 17
+1 / 1 pts
+After assessing customer demand, the next step is to:
+  prepare customer invoices 
+Correct!
+  align resources and output 
+  launch the ERP system 
+  redesign the product 
+
+
+ 
+Question 18
+1 / 1 pts
+Which of the following is listed as an input to the master production scheduling process?
+  shop control 
+  work orders 
+  material plan 
+Correct!
+  demand forecast 
+
+
+ 
+Question 19
+1 / 1 pts
+MRP II expands MRP I by incorporating additional resources such as:
+  branding and media 
+Correct!
+  labor and finance 
+  labels and packaging 
+  discounts and rebates 
+
+
+ 
+Question 20
+1 / 1 pts
+Which of the following is an output of the master production scheduling process?
+  supplier list 
+  labor roster 
+Correct!
+  master schedule 
+  customer survey 
+
+
+Week 9
+
+Question 1
+1 / 1 pts
+Reliability in quality means the ability to:
+Correct!
+  perform as expected over time 
+  look attractive in stores 
+  reduce transport cost 
+  match customer income 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is a core concept of TQM?
+Correct!
+  customer focus 
+  sales promotion 
+  job reduction 
+  product skimming 
+
+
+ 
+Question 3
+1 / 1 pts
+In TQM, the “Management” aspect is associated with:
+  avoiding feedback 
+Correct!
+  organizing work 
+  cutting inspection 
+  reducing demand 
+
+
+ 
+Question 4
+1 / 1 pts
+One significance of ensuring quality is:
+  inventory inflation 
+  supplier dependence 
+  excess overproduction 
+Correct!
+  competitive advantage 
+
+
+ 
+Question 5
+1 / 1 pts
+Which word best reflects the “Total” part of TQM?
+  partial 
+  delayed 
+Correct!
+  whole 
+  isolated 
+
+
+ 
+Question 6
+1 / 1 pts
+Lack of teamwork in TQM implementation means failure to:
+  reduce lot size 
+Correct!
+  cooperate and coordinate 
+  inspect finished goods 
+  classify inventory 
+
+
+ 
+Question 7
+1 / 1 pts
+Serviceability refers to the ease with which a product can be:
+  packed for export 
+  sold in bulk 
+Correct!
+  repaired 
+  redesigned later 
+
+
+ 
+Question 8
+1 / 1 pts
+In the EFQM model, “Customer Results” is classified under:
+Correct!
+  results 
+  inputs 
+  controls 
+  enablers 
+
+
+ 
+Question 9
+1 / 1 pts
+Which of the following is listed as a significance of ensuring quality?
+  employee transfer 
+  market cannibalization 
+  layout balancing 
+Correct!
+  regulatory compliance 
+
+
+ 
+Question 10
+1 / 1 pts
+A major barrier to TQM implementation is:
+  customer orientation 
+Correct!
+  lack of employee involvement 
+  strong teamwork 
+  top management commitment 
+
+
+ 
+Question 11
+1 / 1 pts
+In Garvin’s dimensions, the essential function of a product is called:
+  aesthetics 
+  serviceability 
+Correct!
+  performance 
+  durability 
+
+
+ 
+Question 12
+1 / 1 pts
+According to ISO 9000:2000, quality refers to:
+  maximum production speed 
+  product appearance only 
+Correct!
+  fulfilling requirements 
+  lowest operating cost 
+
+
+ 
+Question 13
+1 / 1 pts
+In the EFQM model, the total number of criteria is:
+  11 
+  5 
+  7 
+Correct!
+  9 
+
+
+ 
+Question 14
+1 / 1 pts
+Which TQM principle emphasizes ongoing enhancement?
+  top management commitment 
+  employee transfer 
+Correct!
+  continuous improvement 
+  financial control 
+
+
+ 
+Question 15
+1 / 1 pts
+In the EFQM model, “Leadership” belongs to the:
+  review side 
+Correct!
+  enabler side 
+  results side 
+  audit side 
+
+
+ 
+Question 16
+1 / 1 pts
+Which of the following is one of the five pillars of TQM?
+  warehousing 
+  advertising 
+Correct!
+  leadership 
+  forecasting 
+
+
+ 
+Question 17
+1 / 1 pts
+Decision-making in TQM should be based on:
+  intuition only 
+  market rumors 
+Correct!
+  facts 
+  hierarchy alone 
+
+
+ 
+Question 18
+1 / 1 pts
+Conformance refers to the degree to which a product:
+  improves shelf display 
+  satisfies advertising goals 
+Correct!
+  conforms to specifications 
+  reduces service cost 
+
+
+ 
+Question 19
+1 / 1 pts
+One basic meaning of quality is the:
+  amount of market share 
+Correct!
+  degree of excellence provided 
+  number of workers used 
+  rate of inventory turnover 
+
+
+ 
+Question 20
+1 / 1 pts
+In Garvin’s dimensions, secondary aspects of performance are called:
+  conformance 
+  reliability 
+Correct!
+  features 
+  durability 
+
+
+Question 1
+1 / 1 pts
+Which word best reflects the “Total” part of TQM?
+  isolated 
+  delayed 
+  partial 
+Correct!
+  whole 
+
+
+ 
+Question 2
+1 / 1 pts
+One significance of ensuring quality is:
+Correct!
+  competitive advantage 
+  excess overproduction 
+  supplier dependence 
+  inventory inflation 
+
+
+ 
+Question 3
+1 / 1 pts
+According to ISO 9000:2000, quality refers to:
+  lowest operating cost 
+  product appearance only 
+Correct!
+  fulfilling requirements 
+  maximum production speed 
+
+
+ 
+Question 4
+1 / 1 pts
+A major barrier to TQM implementation is:
+  customer orientation 
+Correct!
+  lack of employee involvement 
+  top management commitment 
+  strong teamwork 
+
+
+ 
+Question 5
+1 / 1 pts
+In Garvin’s dimensions, secondary aspects of performance are called:
+  durability 
+  reliability 
+Correct!
+  features 
+  conformance 
+
+
+ 
+Question 6
+1 / 1 pts
+In the EFQM model, the total number of criteria is:
+  7 
+  11 
+  5 
+Correct!
+  9 
+
+
+ 
+Question 7
+1 / 1 pts
+Decision-making in TQM should be based on:
+  intuition only 
+  market rumors 
+  hierarchy alone 
+Correct!
+  facts 
+
+
+ 
+Question 8
+1 / 1 pts
+In Garvin’s dimensions, the essential function of a product is called:
+Correct!
+  performance 
+  aesthetics 
+  serviceability 
+  durability 
+
+
+ 
+Question 9
+1 / 1 pts
+Serviceability refers to the ease with which a product can be:
+Correct!
+  repaired 
+  sold in bulk 
+  redesigned later 
+  packed for export 
+
+
+ 
+Question 10
+1 / 1 pts
+Which of the following is a core concept of TQM?
+  product skimming 
+  job reduction 
+Correct!
+  customer focus 
+  sales promotion 
+
+
+ 
+Question 11
+1 / 1 pts
+In TQM, the “Management” aspect is associated with:
+  avoiding feedback 
+Correct!
+  organizing work 
+  cutting inspection 
+  reducing demand 
+
+
+ 
+Question 12
+1 / 1 pts
+Conformance refers to the degree to which a product:
+  satisfies advertising goals 
+  improves shelf display 
+  reduces service cost 
+Correct!
+  conforms to specifications 
+
+
+ 
+Question 13
+1 / 1 pts
+Which of the following is listed as a significance of ensuring quality?
+Correct!
+  regulatory compliance 
+  layout balancing 
+  market cannibalization 
+  employee transfer 
+
+
+ 
+Question 14
+1 / 1 pts
+Which of the following is one of the five pillars of TQM?
+  warehousing 
+Correct!
+  leadership 
+  forecasting 
+  advertising 
+
+
+ 
+Question 15
+1 / 1 pts
+In the EFQM model, “Leadership” belongs to the:
+  review side 
+  audit side 
+  results side 
+Correct!
+  enabler side 
+
+
+ 
+Question 16
+1 / 1 pts
+One basic meaning of quality is the:
+  amount of market share 
+  number of workers used 
+  rate of inventory turnover 
+Correct!
+  degree of excellence provided 
+
+
+ 
+Question 17
+1 / 1 pts
+In the EFQM model, “Customer Results” is classified under:
+  controls 
+Correct!
+  results 
+  inputs 
+  enablers 
+
+
+ 
+Question 18
+1 / 1 pts
+Lack of teamwork in TQM implementation means failure to:
+Correct!
+  cooperate and coordinate 
+  classify inventory 
+  inspect finished goods 
+  reduce lot size 
+
+
+ 
+Question 19
+1 / 1 pts
+Reliability in quality means the ability to:
+  reduce transport cost 
+Correct!
+  perform as expected over time 
+  match customer income 
+  look attractive in stores 
+
+
+ 
+Question 20
+1 / 1 pts
+Which TQM principle emphasizes ongoing enhancement?
+  financial control 
+Correct!
+  continuous improvement 
+  employee transfer 
+  top management commitment 
+
+
+Week 10
+
+Question 1
+1 / 1 pts
+Flowcharts are mainly used to:
+Correct!
+  present a process graphically 
+  classify defects by cost 
+  measure product durability 
+  compute control limits 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following belongs to the new seven QC tools?
+  stratification 
+  histogram 
+  check sheet 
+Correct!
+  tree diagram 
+
+
+ 
+Question 3
+1 / 1 pts
+The first preliminary step in setting up a control procedure is to:
+  choose statistical measures 
+  finalize production cost 
+  record inspection data 
+Correct!
+  select the quality characteristics to be controlled 
+
+
+ 
+Question 4
+1 / 1 pts
+While setting up a control procedure, the manufacturer should analyze the production process to:
+  determine advertising budget 
+  classify customer income 
+  estimate tax burden 
+Correct!
+  find causes of irregularities 
+
+
+ 
+Question 5
+1 / 1 pts
+Attribute data are generally:
+  continuous in nature 
+  expressed in decimals only 
+  measured on a sliding scale 
+Correct!
+  discrete in nature 
+
+
+ 
+Question 6
+1 / 1 pts
+Statistical Process Control (SPC) deals with decisions related to:
+  recruitment and training 
+Correct!
+  specification, production, and inspection 
+  warehousing and dispatch 
+  advertising and pricing 
+
+
+ 
+Question 7
+1 / 1 pts
+A c-chart is generally used to monitor:
+  process capability ratio 
+Correct!
+  number of defects 
+  average sample size 
+  machine speed 
+
+
+ 
+Question 8
+1 / 1 pts
+An accept/reject test of a shaft is an example of:
+  continuous data 
+Correct!
+  attribute data 
+  ratio analysis 
+  variable data 
+
+
+ 
+Question 9
+1 / 1 pts
+Which of the following belongs to the new seven QC tools?
+  control chart 
+  fishbone diagram 
+Correct!
+  affinity diagram 
+  Pareto chart 
+
+
+ 
+Question 10
+1 / 1 pts
+PDPC stands for:
+  Process Data Performance Curve 
+Correct!
+  Process Decision Program Chart 
+  Product Design Planning Chart 
+  Planning Design Production Control 
+
+
+ 
+Question 11
+1 / 1 pts
+In the X-bar R chart illustration, management wanted control limits that include:
+Correct!
+  99.73% of random variation 
+  95% of random variation 
+  90% of random variation 
+  100% of random variation 
+
+
+ 
+Question 12
+1 / 1 pts
+Joseph M. Juran popularized Pareto’s work by suggesting that:
+  all causes are equally important 
+  inspection replaces prevention 
+  variation should be ignored 
+Correct!
+  80% of problems come from 20% of causes 
+
+
+ 
+Question 13
+1 / 1 pts
+The fishbone diagram is also known as the:
+Correct!
+  cause-and-effect diagram 
+  Pareto chart 
+  tree diagram 
+  affinity diagram 
+
+
+ 
+Question 14
+1 / 1 pts
+Prioritization matrices are included under:
+  scheduling tools 
+Correct!
+  new seven QC tools 
+  cost accounting tools 
+  acceptance sampling tools 
+
+
+ 
+Question 15
+1 / 1 pts
+In SQC, measurement data are broadly classified into:
+  planned and actual 
+  fixed and variable 
+Correct!
+  variable and attribute 
+  direct and indirect 
+
+
+ 
+Question 16
+1 / 1 pts
+In the c-chart illustration, the control limits are based on:
+Correct!
+  three standard deviations 
+  one standard deviation 
+  four standard deviations 
+  two standard deviations 
+
+
+ 
+Question 17
+1 / 1 pts
+Pareto charts are based on the work of:
+  Philip Crosby 
+  Walter Shewhart 
+Correct!
+  Vilfredo Pareto 
+  W. Edwards Deming 
+
+
+ 
+Question 18
+1 / 1 pts
+Quality control is intended to ensure that a product or service:
+  reduces promotion cost 
+Correct!
+  meets defined quality criteria 
+  avoids all inspection 
+  maximizes variety 
+
+
+ 
+Question 19
+1 / 1 pts
+Which of the following is one of the seven QC tools?
+  activity network 
+  break-even chart 
+Correct!
+  check sheet 
+  matrix diagram 
+
+
+ 
+Question 20
+1 / 1 pts
+One preliminary step in control procedure design is to:
+  reduce all process variation 
+  avoid recording data 
+Correct!
+  choose statistical measures for the chart 
+  eliminate sampling entirely 
+
+
+Question 1
+1 / 1 pts
+In SQC, measurement data are broadly classified into:
+Correct!
+  variable and attribute 
+  fixed and variable 
+  direct and indirect 
+  planned and actual 
+
+
+ 
+Question 2
+1 / 1 pts
+Attribute data are generally:
+  continuous in nature 
+Correct!
+  discrete in nature 
+  expressed in decimals only 
+  measured on a sliding scale 
+
+
+ 
+Question 3
+1 / 1 pts
+While setting up a control procedure, the manufacturer should analyze the production process to:
+  classify customer income 
+  determine advertising budget 
+  estimate tax burden 
+Correct!
+  find causes of irregularities 
+
+
+ 
+Question 4
+1 / 1 pts
+Statistical Process Control (SPC) deals with decisions related to:
+Correct!
+  specification, production, and inspection 
+  recruitment and training 
+  advertising and pricing 
+  warehousing and dispatch 
+
+
+ 
+Question 5
+1 / 1 pts
+Which of the following belongs to the new seven QC tools?
+Correct!
+  tree diagram 
+  histogram 
+  check sheet 
+  stratification 
+
+
+ 
+Question 6
+1 / 1 pts
+PDPC stands for:
+  Process Data Performance Curve 
+  Product Design Planning Chart 
+  Planning Design Production Control 
+Correct!
+  Process Decision Program Chart 
+
+
+ 
+Question 7
+1 / 1 pts
+In the c-chart illustration, the control limits are based on:
+  two standard deviations 
+Correct!
+  three standard deviations 
+  one standard deviation 
+  four standard deviations 
+
+
+ 
+Question 8
+1 / 1 pts
+In the X-bar R chart illustration, management wanted control limits that include:
+  95% of random variation 
+Correct!
+  99.73% of random variation 
+  90% of random variation 
+  100% of random variation 
+
+
+ 
+Question 9
+1 / 1 pts
+The fishbone diagram is also known as the:
+  affinity diagram 
+Correct!
+  cause-and-effect diagram 
+  tree diagram 
+  Pareto chart 
+
+
+ 
+Question 10
+1 / 1 pts
+Joseph M. Juran popularized Pareto’s work by suggesting that:
+  all causes are equally important 
+Correct!
+  80% of problems come from 20% of causes 
+  inspection replaces prevention 
+  variation should be ignored 
+
+
+ 
+Question 11
+1 / 1 pts
+Which of the following is one of the seven QC tools?
+  activity network 
+Correct!
+  check sheet 
+  matrix diagram 
+  break-even chart 
+
+
+ 
+Question 12
+1 / 1 pts
+One preliminary step in control procedure design is to:
+  reduce all process variation 
+  eliminate sampling entirely 
+Correct!
+  choose statistical measures for the chart 
+  avoid recording data 
+
+
+ 
+Question 13
+1 / 1 pts
+The first preliminary step in setting up a control procedure is to:
+  record inspection data 
+  choose statistical measures 
+  finalize production cost 
+Correct!
+  select the quality characteristics to be controlled 
+
+
+ 
+Question 14
+1 / 1 pts
+Pareto charts are based on the work of:
+Correct!
+  Vilfredo Pareto 
+  W. Edwards Deming 
+  Philip Crosby 
+  Walter Shewhart 
+
+
+ 
+Question 15
+1 / 1 pts
+Flowcharts are mainly used to:
+  classify defects by cost 
+Correct!
+  present a process graphically 
+  measure product durability 
+  compute control limits 
+
+
+ 
+Question 16
+1 / 1 pts
+A c-chart is generally used to monitor:
+Correct!
+  number of defects 
+  machine speed 
+  process capability ratio 
+  average sample size 
+
+
+ 
+Question 17
+1 / 1 pts
+An accept/reject test of a shaft is an example of:
+  ratio analysis 
+Correct!
+  attribute data 
+  continuous data 
+  variable data 
+
+
+ 
+Question 18
+1 / 1 pts
+Quality control is intended to ensure that a product or service:
+  reduces promotion cost 
+  avoids all inspection 
+Correct!
+  meets defined quality criteria 
+  maximizes variety 
+
+
+ 
+Question 19
+1 / 1 pts
+Which of the following belongs to the new seven QC tools?
+  control chart 
+  fishbone diagram 
+Correct!
+  affinity diagram 
+  Pareto chart 
+
+
+ 
+Question 20
+1 / 1 pts
+Prioritization matrices are included under:
+  cost accounting tools 
+Correct!
+  new seven QC tools 
+  scheduling tools 
+  acceptance sampling tools 
+
+
+Week 11
+
+Question 1
+1 / 1 pts
+Stability forms the foundation of the House of Lean.
+  Only for services 
+  Only for logistics 
+Correct!
+  True 
+  False 
+
+
+ 
+Question 2
+1 / 1 pts
+Which of the following is listed as part of JIT practice?
+  isolated departments 
+  large queue sizes 
+  excess safety stock 
+Correct!
+  multi-skilled labourers 
+
+
+ 
+Question 3
+1 / 1 pts
+In 5S, “Sustain” means:
+  cut inspection cost 
+  reduce machine speed 
+Correct!
+  maintain the stabilized workplace 
+  raise batch quantity 
+
+
+ 
+Question 4
+1 / 1 pts
+In lean production, Kanban-based control supports:
+  push production 
+Correct!
+  pull production 
+  batch inspection 
+  preventive maintenance 
+
+
+ 
+Question 5
+1 / 1 pts
+The main goal of the House of Lean includes:
+Correct!
+  highest quality, lowest cost, shortest lead time 
+  highest inventory, lowest output, longest lead time 
+  fastest setup, largest batch, highest buffer 
+  maximum labor, minimum automation, fixed demand 
+
+
+ 
+Question 6
+1 / 1 pts
+The first step in the Kaizen cycle is to:
+Correct!
+  identify problems 
+  test the solution 
+  analyze results 
+  standardize the solution 
+
+
+ 
+Question 7
+1 / 1 pts
+Heijunka is associated with:
+Correct!
+  production levelling 
+  error proofing 
+  worker rotation 
+  quality auditing 
+
+
+ 
+Question 8
+1 / 1 pts
+JIT covers manufacturing activities from design engineering to:
+  depreciation 
+  product withdrawal 
+Correct!
+  delivery 
+  recruitment 
+
+
+ 
+Question 9
+1 / 1 pts
+Just-in-Time is defined as a philosophy based on the planned elimination of waste and:
+  supplier expansion 
+  fixed scheduling rules 
+Correct!
+  continuous improvement of productivity 
+  large-scale automation 
+
+
+ 
+Question 10
+1 / 1 pts
+Jidoka in the House of Lean stresses the need to:
+Correct!
+  stop and notify abnormalities 
+  reduce takt time 
+  increase batch size 
+  centralize all decisions 
+
+
+ 
+Question 11
+1 / 1 pts
+Poka-yoke is best understood as:
+  line balancing 
+Correct!
+  mistake-proofing 
+  capacity cushioning 
+  demand smoothing 
+
+
+ 
+Question 12
+1 / 1 pts
+Lean production emphasises the idea of:
+Correct!
+  continuous improvement 
+  isolated workstations 
+  large inventories 
+  mass buffering 
+
+
+ 
+Question 13
+1 / 1 pts
+In 5S, “Sort” means:
+  group items by cost 
+Correct!
+  eliminate what is not needed 
+  schedule preventive maintenance 
+  label all machines 
+
+
+ 
+Question 14
+1 / 1 pts
+Kanban is primarily a:
+Correct!
+  scheduling system 
+  quality award 
+  forecasting model 
+  cost accounting method 
+
+
+ 
+Question 15
+1 / 1 pts
+In the House of Lean, problem-solving includes:
+  EOQ 
+  break-even analysis 
+Correct!
+  5 Whys 
+  MRP 
+
+
+ 
+Question 16
+1 / 1 pts
+In 5S, “Shine” refers to:
+  classify by value 
+Correct!
+  clean and inspect the area 
+  stop the assembly line 
+  employee rotation 
+
+
+ 
+Question 17
+1 / 1 pts
+The final step in the Kaizen cycle is to:
+Correct!
+  standardize the solution 
+  create solutions 
+  inspect raw materials 
+  measure results 
+
+
+ 
+Question 18
+1 / 1 pts
+Kanban signals that the downstream workstation is ready for the upstream workstation to:
+  stop production permanently 
+  increase inventory levels 
+Correct!
+  produce another batch 
+  inspect finished goods 
+
+
+ 
+Question 19
+1 / 1 pts
+Small lot production is an element of the lean production system.
+Correct!
+  True 
+  False 
+  Only in services 
+  Only in retail 
+
+
+ 
+Question 20
+1 / 1 pts
+After creating solutions in the Kaizen cycle, the next step is to:
+  identify problems 
+  document waste 
+Correct!
+  test the solutions 
+  estimate demand 
+
+
+Question 1
+1 / 1 pts
+In 5S, “Shine” refers to:
+  stop the assembly line 
+Correct!
+  clean and inspect the area 
+  classify by value 
+  employee rotation 
+
+
+ 
+Question 2
+1 / 1 pts
+JIT covers manufacturing activities from design engineering to:
+Correct!
+  delivery 
+  recruitment 
+  depreciation 
+  product withdrawal 
+
+
+ 
+Question 3
+1 / 1 pts
+In the House of Lean, problem-solving includes:
+Correct!
+  5 Whys 
+  MRP 
+  EOQ 
+  break-even analysis 
+
+
+ 
+Question 4
+1 / 1 pts
+In 5S, “Sort” means:
+  group items by cost 
+  label all machines 
+  schedule preventive maintenance 
+Correct!
+  eliminate what is not needed 
+
+
+ 
+Question 5
+1 / 1 pts
+Lean production emphasises the idea of:
+  mass buffering 
+  isolated workstations 
+  large inventories 
+Correct!
+  continuous improvement 
+
+
+ 
+Question 6
+1 / 1 pts
+Stability forms the foundation of the House of Lean.
+  Only for services 
+Correct!
+  True 
+  Only for logistics 
+  False 
+
+
+ 
+Question 7
+1 / 1 pts
+Which of the following is listed as part of JIT practice?
+  excess safety stock 
+  isolated departments 
+Correct!
+  multi-skilled labourers 
+  large queue sizes 
+
+
+ 
+Question 8
+1 / 1 pts
+After creating solutions in the Kaizen cycle, the next step is to:
+Correct!
+  test the solutions 
+  identify problems 
+  estimate demand 
+  document waste 
+
+
+ 
+Question 9
+1 / 1 pts
+Small lot production is an element of the lean production system.
+  Only in services 
+  Only in retail 
+  False 
+Correct!
+  True 
+
+
+ 
+Question 10
+1 / 1 pts
+In lean production, Kanban-based control supports:
+  push production 
+  batch inspection 
+  preventive maintenance 
+Correct!
+  pull production 
+
+
+ 
+Question 11
+1 / 1 pts
+Kanban is primarily a:
+  cost accounting method 
+  forecasting model 
+  quality award 
+Correct!
+  scheduling system 
+
+
+ 
+Question 12
+1 / 1 pts
+The main goal of the House of Lean includes:
+Correct!
+  highest quality, lowest cost, shortest lead time 
+  maximum labor, minimum automation, fixed demand 
+  highest inventory, lowest output, longest lead time 
+  fastest setup, largest batch, highest buffer 
+
+
+ 
+Question 13
+1 / 1 pts
+Kanban signals that the downstream workstation is ready for the upstream workstation to:
+Correct!
+  produce another batch 
+  increase inventory levels 
+  stop production permanently 
+  inspect finished goods 
+
+
+ 
+Question 14
+1 / 1 pts
+The first step in the Kaizen cycle is to:
+  standardize the solution 
+  test the solution 
+  analyze results 
+Correct!
+  identify problems 
+
+
+ 
+Question 15
+1 / 1 pts
+The final step in the Kaizen cycle is to:
+Correct!
+  standardize the solution 
+  measure results 
+  inspect raw materials 
+  create solutions 
+
+
+ 
+Question 16
+1 / 1 pts
+In 5S, “Sustain” means:
+  cut inspection cost 
+Correct!
+  maintain the stabilized workplace 
+  reduce machine speed 
+  raise batch quantity 
+
+
+ 
+Question 17
+1 / 1 pts
+Jidoka in the House of Lean stresses the need to:
+Correct!
+  stop and notify abnormalities 
+  increase batch size 
+  centralize all decisions 
+  reduce takt time 
+
+
+ 
+Question 18
+1 / 1 pts
+Poka-yoke is best understood as:
+Correct!
+  mistake-proofing 
+  line balancing 
+  demand smoothing 
+  capacity cushioning 
+
+
+ 
+Question 19
+1 / 1 pts
+Just-in-Time is defined as a philosophy based on the planned elimination of waste and:
+Correct!
+  continuous improvement of productivity 
+  fixed scheduling rules 
+  supplier expansion 
+  large-scale automation 
+
+
+ 
+Question 20
+1 / 1 pts
+Heijunka is associated with:
+Correct!
+  production levelling 
+  quality auditing 
+  worker rotation 
+  error proofing 
+
+
+
+
+
+
